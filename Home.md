@@ -1,1 +1,1 @@
-Welcome to the eexcess wiki!
+Welcome to the documentation wiki!
