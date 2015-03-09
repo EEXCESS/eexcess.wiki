@@ -16,4 +16,4 @@ This is the EEXCESS Documentation Wiki for cross-component documentation. Detail
 
 ## Handbook for integration of a new Dataprovider
 
-On the page https://github.com/EEXCESS/documentation/wiki/Integration-of-a-New-Data-Provider we provide a Handbook for the integration of a new Dataprovider.
+On the page https://github.com/EEXCESS/eexcess/wiki/Integration-of-a-New-Data-Provider we provide a Handbook for the integration of a new Dataprovider.
