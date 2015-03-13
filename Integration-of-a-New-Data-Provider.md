@@ -8,6 +8,7 @@ Here we give a brief introduction to the ConfigTool:
 
 1. Create a new project with the ConfigTool, while entering a name for the project and select a Source Schema and a Target Schema. 
 A “project” here is a very special mapping from one local data format (Source Schema) to an output data format (Target Schema, here: EEXCESS data format).
+![](https://github.com/EEXCESS/EEXCESS.github.io/blob/master/img/config-tool-screenshot-edit-concept.png)
 2. Create a concept in the Source Schema for every field which needs to be mapped. 
 3. Define mappings from the new Concepts in the Source Schema to the MEON-Concepts. The MEON-Concepts already contain the definition of the EEXCESS data format in which the local data should be mapped. 
 4. When all mappings are defined Transformation-Files can be created directly with the ConfigTool (Menu Transformation -> Create XSL). This Transformation-File is used in the PartnerRecommender later on.
