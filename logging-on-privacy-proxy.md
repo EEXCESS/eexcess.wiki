@@ -622,4 +622,21 @@ curl -v -H "Accept: application/json" -H "origin: WP" -H "Content-Type: applicat
 }' \
 http://<host>:<port><path><logging endpoint>
 ```
-Where `<host>`,`<port>`, `<path>` and `<logging endpoint>` must be replaced by actual values. The `-v` switch makes the output verbose. This is required, because, if the request has been processed correctly, no output appears without this flag. The `-v` flag causes `curl` to print  (among other information) the HTTP status. When the status is equal to `HTTP/1.1 200 OK` things worked as expected, otherwise they didn't.
+Where `<host>`,`<port>`, `<path>` and `<logging endpoint>` must be replaced by actual values. The `-v` switch makes the output verbose. This is required, because, if the request has been processed correctly, no output appears without this flag. The `-v` flag causes `curl` to print  (among other information) the HTTP status. When the status is equal to `HTTP/1.1 200 OK` things worked as expected, otherwise they didn't. This request adds the "origin"-attribute to the request header ("origin:WP" - the request originated from the **W**ordpress-**P**lugin [**WP**]. An alternative way would be to add it to the request body:
+```
+curl -v -H "Accept: application/json" -H "Content-Type: application/json" -d \
+'{ \
+	"resource":"http://www.econbiz.de/Record/10009492734", \
+	"timestamp":1404209607918, \
+	"type":"view", \
+	"context":{ \
+		"query":"loom" \
+	}, \
+	"beenRecommended":true, \
+	"action":"cited", \
+	"uuid":"E993A29B-A063-426D-896E-131F85193EB7", \
+	"origin":"GDOCS"
+}' \
+http://<host>:<port><path><logging endpoint>
+```
+In this case, "GDOCS" indicates that the request originated from a Google-Docs-Addon.
