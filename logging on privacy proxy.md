@@ -7,6 +7,8 @@ The following interactions are currently logged on the privacy proxy (all includ
 * rating (+ resource url, rating value [1|2])
 * FacetScape {mode:<"selection" | "deselection" | "include" | "exclude" | "move">,facetName,facetValue,uuid} in separate logfile
 
+_**NOTE: Applications, which do not transmit an "origin"-attribute by default should add it explicitly, either in the request header or in the json-body!**_ (see [log/rview](#view) for an example with the "origin"-attribute in the body)
+
 
 The user profile logged along with a query is basically identical to the [request format of the federated recommender](https://github.com/EEXCESS/documentation/wiki/json-exchange-format#request-format). Depending on the privacy policy, some attributes may not be given.
 In addition, the following adaptations are made if the query is sent by the extension:
@@ -171,6 +173,7 @@ log entry:
 }
 ```
 
+<a href="view"></a>
 ## /log/rview
 input:
 ```javascript
@@ -183,7 +186,8 @@ input:
 	},
 	"beenRecommended" : true,
 	"action" : "result-view",
-	"uuid" : "E993A29B-A063-426D-896E-131F85193EB7"
+	"uuid" : "E993A29B-A063-426D-896E-131F85193EB7",
+	"origin" : "WP" // optional, indicates that the request originated from a wordpress-plugin in this case. Should be either specified in the request body (as in this example), or as an additional attribute in the request header.
 }
 ```
 log entry:  
