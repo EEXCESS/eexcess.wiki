@@ -1,3 +1,5 @@
+This file describes the logging on privacy-proxy level. It applies for the version deployed on the development server (http://eexcess-dev.joanneum.at/eexcess-privacy-proxy/api/v1/).
+
 The following interactions are currently logged on the privacy proxy (all including a timestamp, origin and ip):
 * query (+ whole user profile as shown below)
 * activated query (when the user decides to display results of an automatic query executed in the background)
