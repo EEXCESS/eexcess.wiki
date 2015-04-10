@@ -3,8 +3,8 @@ This page gives an overview over the different milestones and planned releases f
 # Milestone 4th May  
 
 ## WP 2/5 
-- Browser Plugin update including entity centric information needs (locations, organisations, persons, categories) (UP)
-- Provision of a development browser plugin installable either from source or from the chrome web store (UP)
+- Browser Plugin update including entity centric information needs (locations, organisations, persons, categories) (UP) [JIRA 264](https://digital-jira.joanneum.at/browse/EEX-264)
+- Provision of a development browser plugin installable either from source or from the chrome web store (UP) [JIRA 265](https://digital-jira.joanneum.at/browse/EEX-265)
 
 ## WP 3
 - Analysis of query strategies and definition of a query strategy (MEN)
@@ -29,6 +29,7 @@ This page gives an overview over the different milestones and planned releases f
 
 ## WP 2/5
 - First Client Modularization 
+- Provide a design and clickable prototype for the new UI interaction design [JIRA ](https://digital-jira.joanneum.at/browse/EEX-266).
 
 ## WP 3
 - Source Selection using Word-Net Categories (KC)
