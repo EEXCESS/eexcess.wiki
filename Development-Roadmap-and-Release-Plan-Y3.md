@@ -29,7 +29,7 @@ This page gives an overview over the different milestones and planned releases f
 
 ## WP 2/5
 - First Client Modularization 
-- Provide a design and clickable prototype for the new UI interaction design [JIRA ](https://digital-jira.joanneum.at/browse/EEX-266).
+- Provide a design and clickable prototype for the new UI interaction design [JIRA 266](https://digital-jira.joanneum.at/browse/EEX-266).
 
 ## WP 3
 - Source Selection using Word-Net Categories (KC)
