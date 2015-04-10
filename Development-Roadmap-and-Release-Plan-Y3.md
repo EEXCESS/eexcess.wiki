@@ -1,0 +1,97 @@
+This page gives a rough overview over the different milestones and planned releases. Roughly speaking, there will be a milestone every month which includes a deployment of the components.
+
+# Milestone 4th May  
+
+## WP 2/5 
+- Browser Plugin update including entity centric information needs (locations, organisations, persons, categories) (UP)
+- Provision of a development browser plugin installable either from source or from the chrome web store (UP)
+
+## WP 3
+- Analysis of query strategies and definition of a query strategy (MEN)
+- Partner Badge extension with additional information (MEN)
+- Analyse source selection feedback from partner guide (MEN)
+- Finish Query Expansion and Diversity Analysis  (KC)
+- Finish Block Diversity (KC) 
+- Deployment of a standalone federated recommender (KC) 
+- **Proposal for a new return format** (KC)
+- **Update of the development version recommender** (KC)
+
+## WP 4
+- Proposal for implementing the visualisation detail call (JR-DIG)
+
+## WP 6 
+
+
+## WP7 
+- [Getting started Guide for new Partners](https://docs.google.com/document/d/1YMOiWEeXy9Iu_3g0YxGpwbrjLhnMSynVK7RkmK169Vo/edit#heading=h.hyliucegegra)
+
+# Milestone 1st June
+
+## WP 2/5
+- First Client Modularization 
+
+## WP 3
+- Source Selection using Word-Net Categories (KC)
+- First limited evaluation of the result re-ranking and blocking approach
+
+## WP 4
+- Implementation and documentation of the detail-call for visualisations (JR-DIG)
+
+## WP 6 
+
+## WP 7 
+
+# Milestone 1st July
+
+## WP 2/5
+- Finished Client Modularization
+- Alpha version of new interaction concept for the browser plugin
+
+## WP 3
+- Implementation of the new return format of the Federated Recommender (KC)
+- Alpha Deployment of Federated Recommender (KC/JRDIG)
+
+# Milestone 1st September
+
+## WP 2/5
+- Beta version of new interaction concept for the browser plugin
+- Visualisation for the browser plugin
+- Alpha Version of Google Docs Plugin
+
+## WP 3
+- Beta Deployment of the Federated Recommender
+
+## WP 6 
+
+## WP 7 
+
+
+
+# Milestone 1st October
+
+## WP 2/5
+- Final version for the browser plugin including visualisations and new interaction concepts (UP)
+- Final version of the Google Docs plugin (UP)
+
+## WP 3
+- Implementation of the new return format of the Federated Recommender (KC)
+- Final Deployment of Federated Recommender (KC/JRDIG)
+
+# Milestone 1st November
+
+## WP 2/5
+- Early Bugfixes for browser plugin and google docs plugin (UP)
+
+## WP 3
+- Bugfixes
+- Concept for a configurable Open Search Partner Recommender Platform
+
+
+## WP 6 
+
+## WP 7 
+
+
+
+
+
