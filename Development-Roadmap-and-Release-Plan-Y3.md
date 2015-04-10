@@ -1,4 +1,4 @@
-This page gives a rough overview over the different milestones and planned releases. Roughly speaking, there will be a milestone every month which includes a deployment of the components.
+This page gives an overview over the different milestones and planned releases for Year 3. Roughly speaking, there will be a milestone every month which includes a deployment of the components. Details and issues should be handled with [the EEXCESS JIRA System](https://digital-jira.joanneum.at/browse/EEX). Please also link from your task descriptions below to the corresponding JIRA items for clarification.
 
 # Milestone 4th May  
 
