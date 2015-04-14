@@ -20,7 +20,7 @@ This page gives an overview over the different milestones and planned releases f
 - Proposal for implementing the visualisation detail call (JR-DIG)
 
 ## WP 6 
-
+- Finish the implementation of the new version of the user profile / privacy GUI. 
 
 ## WP7 
 - [Getting started Guide for new Partners](https://docs.google.com/document/d/1YMOiWEeXy9Iu_3g0YxGpwbrjLhnMSynVK7RkmK169Vo/edit#heading=h.hyliucegegra)
@@ -91,7 +91,6 @@ This page gives an overview over the different milestones and planned releases f
 ## WP 6 
 
 ## WP 7 
-
 
 
 
