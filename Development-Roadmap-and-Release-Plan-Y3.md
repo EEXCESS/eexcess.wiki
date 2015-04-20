@@ -38,6 +38,7 @@ This page gives an overview over the different milestones and planned releases f
 
 ## WP 4
 - Implementation and documentation of the detail-call for visualisations (JR-DIG)
+-- Replace RDF with a referrer pattern [JIRA 260] (https://digital-jira.joanneum.at/browse/EEX-260)
 
 ## WP 6 
 - Deployment of the privacy proxy (composed of a receiver and an issuer)
