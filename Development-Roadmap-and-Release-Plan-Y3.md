@@ -29,7 +29,7 @@ This page gives an overview over the different milestones and planned releases f
 # Milestone 1st June
 
 ## WP 2/5
-- First Client Modularization 
+- First Client Modularization  [JIRA 270](https://digital-jira.joanneum.at/browse/EEX-270)
 - Provide a design and clickable prototype for the new UI interaction design [JIRA 266](https://digital-jira.joanneum.at/browse/EEX-266).
 
 ## WP 3
@@ -49,7 +49,7 @@ This page gives an overview over the different milestones and planned releases f
 # Milestone 1st July
 
 ## WP 2/5
-- Finished Client Modularization
+- Finished Client Modularization [JIRA 270](https://digital-jira.joanneum.at/browse/EEX-270)
 - Alpha version of new interaction concept for the browser plugin
 
 ## WP 3
@@ -96,5 +96,4 @@ This page gives an overview over the different milestones and planned releases f
 ## WP 6 
 
 ## WP 7 
-
 
