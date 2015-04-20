@@ -9,6 +9,7 @@ This page gives an overview over the different milestones and planned releases f
 
 ## WP 3
 - Analysis of query strategies and definition of a query strategy (MEN)
+  - List of search fields supported by each partner's API
 - Partner Badge extension with additional information (MEN)
 - Analyse source selection feedback from partner guide (MEN)
 - Finish Query Expansion and Diversity Analysis  (KC)
@@ -26,6 +27,13 @@ This page gives an overview over the different milestones and planned releases f
 
 ## WP7 
 - [Getting started Guide for new Partners](https://docs.google.com/document/d/1YMOiWEeXy9Iu_3g0YxGpwbrjLhnMSynVK7RkmK169Vo/edit#heading=h.hyliucegegra)
+
+# Milestone End May  
+## WP 3
+- Resubmit D3.2 (KC, MEN)
+- Step-2-step guide on how to implement a new partner recommender (MEN)
+- Current status of narrative paths (MEN)
+- Getting started guide experiment: reproduce partners' results in Federated Recommender (MEN)
 
 # Milestone 1st June
 [JIRA for this milestone] (https://digital-jira.joanneum.at/browse/EEX/fixforversion/14119/)
