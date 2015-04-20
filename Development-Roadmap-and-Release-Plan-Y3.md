@@ -1,6 +1,7 @@
 This page gives an overview over the different milestones and planned releases for Year 3. Roughly speaking, there will be a milestone every month which includes a deployment of the components. Details and issues should be handled with [the EEXCESS JIRA System](https://digital-jira.joanneum.at/browse/EEX). Please also link from your task descriptions below to the corresponding JIRA items for clarification.
 
 # Milestone 4th May  
+[JIRA for this milestone] (https://digital-jira.joanneum.at/browse/EEX/fixforversion/14118/)
 
 ## WP 2/5 
 - Browser Plugin update including entity centric information needs (locations, organisations, persons, categories) (UP) [JIRA 264](https://digital-jira.joanneum.at/browse/EEX-264)
@@ -27,6 +28,7 @@ This page gives an overview over the different milestones and planned releases f
 - [Getting started Guide for new Partners](https://docs.google.com/document/d/1YMOiWEeXy9Iu_3g0YxGpwbrjLhnMSynVK7RkmK169Vo/edit#heading=h.hyliucegegra)
 
 # Milestone 1st June
+[JIRA for this milestone] (https://digital-jira.joanneum.at/browse/EEX/fixforversion/14119/)
 
 ## WP 2/5
 - First Client Modularization (UP) [JIRA 270](https://digital-jira.joanneum.at/browse/EEX-270)
@@ -47,6 +49,7 @@ This page gives an overview over the different milestones and planned releases f
 ## WP 7 
 
 # Milestone 1st July
+[JIRA for this milestone] (https://digital-jira.joanneum.at/browse/EEX/fixforversion/14120/)
 
 ## WP 2/5
 - Finished Client Modularization (UP) [JIRA 270](https://digital-jira.joanneum.at/browse/EEX-270)
@@ -57,6 +60,7 @@ This page gives an overview over the different milestones and planned releases f
 - Alpha Deployment of Federated Recommender (KC/JRDIG)
 
 # Milestone 1st September
+[JIRA for this milestone] (https://digital-jira.joanneum.at/browse/EEX/fixforversion/13515/)
 
 ## WP 2/5
 - Beta version of new interaction concept for the browser plugin
@@ -74,6 +78,7 @@ This page gives an overview over the different milestones and planned releases f
 
 
 # Milestone 1st October
+[JIRA for this milestone] (https://digital-jira.joanneum.at/browse/EEX/fixforversion/13516/)
 
 ## WP 2/5
 - Final version for the browser plugin including visualisations and new interaction concepts (UP)
@@ -84,6 +89,7 @@ This page gives an overview over the different milestones and planned releases f
 - Final Deployment of Federated Recommender (KC/JRDIG)
 
 # Milestone 1st November
+[JIRA for this milestone] (https://digital-jira.joanneum.at/browse/EEX/fixforversion/13517/)
 
 ## WP 2/5
 - Early Bugfixes for browser plugin and google docs plugin (UP)
