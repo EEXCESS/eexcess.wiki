@@ -19,7 +19,7 @@ This page gives an overview over the different milestones and planned releases f
 - **Update of the development version recommender** (KC)
 
 ## WP 4
-- Proposal for implementing the visualisation detail call (JR-DIG)
+- Proposal for implementing the visualisation detail call (JR-DIG) [JIRA 273](https://digital-jira.joanneum.at/browse/EEX-273)
 
 ## WP 6 
 - Finish the implementation of the new version of the user profile / privacy GUI
