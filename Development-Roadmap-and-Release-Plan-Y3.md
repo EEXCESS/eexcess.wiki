@@ -7,7 +7,7 @@ This page gives an overview over the different milestones and planned releases f
 - Browser Plugin update including entity centric information needs (locations, organisations, persons, categories) (UP) [JIRA 264](https://digital-jira.joanneum.at/browse/EEX-264)
   - link augementation
   - paragraph detection
-  - entity service 
+  - entity service (also retrieve type of entities [JIRA 274] (https://digital-jira.joanneum.at/browse/EEX-274)
 - Provision of a development browser plugin installable either from source or from the chrome web store (UP) [JIRA 265](https://digital-jira.joanneum.at/browse/EEX-265)
 
 ## WP 3
@@ -113,4 +113,3 @@ This page gives an overview over the different milestones and planned releases f
 ## WP 6 
 
 ## WP 7 
-
