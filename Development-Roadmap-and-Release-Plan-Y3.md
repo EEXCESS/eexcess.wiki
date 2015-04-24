@@ -111,5 +111,7 @@ This page gives an overview over the different milestones and planned releases f
 
 
 ## WP 6 
+- Two switchable privacy proxies. One proxy that implements the unlinkable protocol and one proxy that is just a proxy. 
+- It should be two proxy for easily switching in case of sensitive queries/non-sensitiv queries or in case of performance issues
 
 ## WP 7 
