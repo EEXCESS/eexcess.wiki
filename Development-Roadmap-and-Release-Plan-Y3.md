@@ -24,6 +24,10 @@ This page gives an overview over the different milestones and planned releases f
 ## WP 4
 - Proposal for implementing the visualisation detail call (JR-DIG) [JIRA 273](https://digital-jira.joanneum.at/browse/EEX-273)
 
+- Check mapping of KBL-AMBL metadata [JIRA 206] (https://digital-jira.joanneum.at/browse/EEX-206)
+- KIM thumbnails [JIRA 271] (https://digital-jira.joanneum.at/browse/EEX-271)
+
+
 ## WP 6 
 - Finish the implementation of the new version of the user profile / privacy GUI
 - Implementation of the getRegisteredPartners on the Privacy Proxy [JIRA 263](https://digital-jira.joanneum.at/browse/EEX-263)
