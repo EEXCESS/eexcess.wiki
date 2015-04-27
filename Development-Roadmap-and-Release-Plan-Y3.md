@@ -74,6 +74,9 @@ This page gives an overview over the different milestones and planned releases f
 - Implementation of the new return format of the Federated Recommender (KC)
 - Alpha Deployment of Federated Recommender (KC/JRDIG)
 
+## WP4
+- Implementation of enrichment - next version (JR-DIG)
+
 # Milestone 1st September
 [JIRA for this milestone] (https://digital-jira.joanneum.at/browse/EEX/fixforversion/13515/)
 
