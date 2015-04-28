@@ -29,7 +29,8 @@ This page gives an overview over the different milestones and planned releases f
 
 
 ## WP 6 
-- Finish the implementation of the new version of the user profile / privacy GUI (Google Chrome extension). 
+- Finish the implementation of the new version of the user profile GUI (Google Chrome extension). 
+- Documentation of the code  of the user profile GUI (using [YUIDoc](http://yui.github.io/yuidoc/)). 
 - Implementation of the getRegisteredPartners on the Privacy Proxy [JIRA 263](https://digital-jira.joanneum.at/browse/EEX-263). 
 
 ## WP7 
