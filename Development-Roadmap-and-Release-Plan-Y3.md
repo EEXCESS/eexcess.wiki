@@ -45,6 +45,8 @@ This page gives an overview over the different milestones and planned releases f
 
 ## WP 6
 - Integrate the new user profile data in the query generation process. 
+- Start the implementation of the new Privacy Proxy (composed of a receiver and an issuer). 
+- Start the implementation of the unlinkability protocol. 
 
 # Milestone 1st June
 [JIRA for this milestone] (https://digital-jira.joanneum.at/browse/EEX/fixforversion/14119/)
@@ -63,8 +65,8 @@ This page gives an overview over the different milestones and planned releases f
 - Add Mapping for license [JIRA 173] (https://digital-jira.joanneum.at/browse/EEX-173)
 
 ## WP 6
-- Implementation and deployment of the privacy proxy composed of a Receiver and an Issuer. 
-- Implementation of the unlinkability protocol. 
+- Deployment of the new Privacy Proxy. 
+- (Integration of the unlinkability protocol.) 
 
 ## WP 7 
 
@@ -94,7 +96,7 @@ This page gives an overview over the different milestones and planned releases f
 - Beta Deployment of the Federated Recommender
 
 ## WP 6 
-- Implementation of the indistinguishability protocol
+- Integration of the indistinguishability protocol. 
 
 ## WP 7 
 
