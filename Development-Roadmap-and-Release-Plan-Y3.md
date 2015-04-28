@@ -100,7 +100,7 @@ This page gives an overview over the different milestones and planned releases f
 [JIRA for this milestone] (https://digital-jira.joanneum.at/browse/EEX/fixforversion/13516/)
 
 ## WP 2/5
-- Final version for the browser plugin including visualisations and new interaction concepts (UP)
+- Final version for the browser plugin including visualisations and new interaction concepts (KNOW, UP)
 - Final version of the Google Docs plugin (UP)
 
 ## WP 3
