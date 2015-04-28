@@ -43,6 +43,9 @@ This page gives an overview over the different milestones and planned releases f
 - Current status of narrative paths (MEN)
 - Getting started guide experiment: reproduce partners' results in Federated Recommender (MEN)
 
+## WP 6
+- Integrate the new user profile data in the query generation process. 
+
 # Milestone 1st June
 [JIRA for this milestone] (https://digital-jira.joanneum.at/browse/EEX/fixforversion/14119/)
 
@@ -59,9 +62,9 @@ This page gives an overview over the different milestones and planned releases f
   - Replace RDF with a referrer pattern [JIRA 260] (https://digital-jira.joanneum.at/browse/EEX-260)
 - Add Mapping for license [JIRA 173] (https://digital-jira.joanneum.at/browse/EEX-173)
 
-## WP 6 
-- Deployment of the privacy proxy (composed of a receiver and an issuer)
-- Implementation of the unlinkability protocol
+## WP 6
+- Implementation and deployment of the privacy proxy composed of a Receiver and an Issuer. 
+- Implementation of the unlinkability protocol. 
 
 ## WP 7 
 
