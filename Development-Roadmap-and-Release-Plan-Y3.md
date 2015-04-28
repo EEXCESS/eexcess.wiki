@@ -82,9 +82,9 @@ This page gives an overview over the different milestones and planned releases f
 [JIRA for this milestone] (https://digital-jira.joanneum.at/browse/EEX/fixforversion/13515/)
 
 ## WP 2/5
-- Beta version of new interaction concept for the browser plugin
-- Visualisation for the browser plugin
-- Alpha Version of Google Docs Plugin
+- Beta version of new interaction concept for the browser plugin (UP)
+- Visualisation for the browser plugin (KNOW)
+- Alpha Version of Google Docs Plugin (UP)
 
 ## WP 3
 - Beta Deployment of the Federated Recommender
