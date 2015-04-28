@@ -8,7 +8,7 @@ This page gives an overview over the different milestones and planned releases f
   - link augementation
   - paragraph detection
   - entity service (also retrieve type of entities [JIRA 274] (https://digital-jira.joanneum.at/browse/EEX-274)
-- Provision of a development browser plugin installable either from source or from the chrome web store (UP) [JIRA 265](https://digital-jira.joanneum.at/browse/EEX-265)
+- Provision of a development browser plugin installable either from source or from the chrome web store (UP) [JIRA 265](https://digital-jira.joanneum.at/browse/EEX-265) _this might be delayed, because we depend on the new API from the federated recommender, waiting for being notified what changes are on the dev compared to the stable server_
 
 ## WP 3
 - Analysis of query strategies and definition of a query strategy (MEN)
