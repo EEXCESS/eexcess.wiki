@@ -4,11 +4,11 @@ This page gives an overview over the different milestones and planned releases f
 [JIRA for this milestone] (https://digital-jira.joanneum.at/browse/EEX/fixforversion/14118/)
 
 ## WP 2/5 
-- Browser Plugin update including entity centric information needs (locations, organisations, persons, categories) (UP) [JIRA 264](https://digital-jira.joanneum.at/browse/EEX-264)
+- Browser Plugin update including entity centric information needs (locations, organisations, persons, categories) (UP) [JIRA 264 - solved](https://digital-jira.joanneum.at/browse/EEX-264)
   - link augementation
   - paragraph detection
-  - entity service (also retrieve type of entities [JIRA 274] (https://digital-jira.joanneum.at/browse/EEX-274)
-- Provision of a development browser plugin installable either from source or from the chrome web store (UP) [JIRA 265](https://digital-jira.joanneum.at/browse/EEX-265) 
+  - entity service (also retrieve type of entities) [JIRA 274 - solved] (https://digital-jira.joanneum.at/browse/EEX-274)
+- Provision of a development browser plugin installable either from source or from the chrome web store (UP) [JIRA 265 - solved ](https://digital-jira.joanneum.at/browse/EEX-265) 
 
 ## WP 3
 - Analysis of query strategies and definition of a query strategy (MEN)
