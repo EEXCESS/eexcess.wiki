@@ -14,5 +14,8 @@ This is the EEXCESS Documentation Wiki for cross-component documentation. Detail
 - [Adoption of the Chrome Extension to the SITOS Plugin](serverside-implementation-into-sitos) in the first year prototype. The documentation should show the process on how to re-use EEXCESS client technology in special purpose settings. 
 - [Extension styling](Extension-Styling) describes how the Chrome Extension can be styled in order to get a partner branding.  
 
+## General Topics
+- [Query Construction and Query Language](Query-Construction-and-Query-Language)
+
 ## Handbooks and HowTo's
  - [Integration of a New Data Provider](https://github.com/EEXCESS/eexcess/wiki/Integration-of-a-New-Data-Provider)
