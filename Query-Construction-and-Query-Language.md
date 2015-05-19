@@ -33,6 +33,11 @@ Keyword and Entity also correspond to one context entry in the JSON format, i.e.
          "weight":0.1,
          "reason":"manual"
       }
+      .
+      .
+      .
+   ]
+
 
 Since all partner systems of the recommender are search based, the profile has to be translated into a query language. While the individual translation depends on the partner system, the following semantics is retained by the recommender:
     1. An entities or a keywords terms are combined with an AND semantic, i.e. all terms must be contained in a document. Order or closeness does not play a role.
