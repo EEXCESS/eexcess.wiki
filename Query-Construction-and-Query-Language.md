@@ -25,6 +25,15 @@ Every keyword or entity consists of a list of terms, where a `term` is defined a
      term = sequence of non-space characters
      entity = sequence of non-space characters
     
+Keyword and Entity also correspond to one context entry in the JSON format, i.e.
+    
+    "contextKeywords":[
+      {
+         "text":"term1 term2 ...",
+         "weight":0.1,
+         "reason":"manual"
+      }
+
 Since all partner systems of the recommender are search based, the profile has to be translated into a query language. While the individual translation depends on the partner system, the following semantics is retained by the recommender:
     1. An entities or a keywords terms are combined with an AND semantic, i.e. all terms must be contained in a document. Order or closeness does not play a role.
     2. Multiply entities or keywords are combined in an OR semantic, i.e. one entity or keyword must be contained in a document to be returned. Documents containing more entities should be ranked higher. 
@@ -35,5 +44,10 @@ So basically, the resulting query looks like
 
 ## Client Behaviour
 
+The Chrome Plugin (C4) has the following search syntax:
+
+    entityType:"term1 term2" "term3 term4"
+
+If the entity type is not provided, the terms are considered as keywords (as with `"term3 term4"`)
 
 
