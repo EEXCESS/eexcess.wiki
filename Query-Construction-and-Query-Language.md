@@ -36,7 +36,7 @@ Keyword and Entity also correspond to one context entry in the JSON format, i.e.
       .
       .
       .
-   ]
+     ]
 
 
 Since all partner systems of the recommender are search based, the profile has to be translated into a query language. While the individual translation depends on the partner system, the following semantics is retained by the recommender:
