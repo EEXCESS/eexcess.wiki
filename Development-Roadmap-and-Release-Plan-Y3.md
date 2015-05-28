@@ -96,6 +96,7 @@ This page gives an overview over the different milestones and planned releases f
 
 ## WP 3
 - Beta Deployment of the Federated Recommender
+- Development version of narrative paths web plugin (MEN)
 
 ## WP 6 
 - Integration of the indistinguishability protocol. 
@@ -114,6 +115,7 @@ This page gives an overview over the different milestones and planned releases f
 ## WP 3
 - Implementation of the new return format of the Federated Recommender (KC)
 - Final Deployment of Federated Recommender (KC/JRDIG)
+- Deployment of narrative paths demonstrator at labs.mendeley.com (MEN)
 
 # Milestone 1st November
 [JIRA for this milestone] (https://digital-jira.joanneum.at/browse/EEX/fixforversion/13517/)
