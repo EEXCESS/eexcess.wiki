@@ -4,25 +4,25 @@ This page gives an overview over the different milestones and planned releases f
 [JIRA for this milestone] (https://digital-jira.joanneum.at/browse/EEX/fixforversion/14118/)
 
 ## WP 2/5 
-- Browser Plugin update including entity centric information needs (locations, organisations, persons, categories) (UP) [JIRA 264 - solved](https://digital-jira.joanneum.at/browse/EEX-264)
-  - link augementation
-  - paragraph detection
-  - entity service (also retrieve type of entities) [JIRA 274 - solved] (https://digital-jira.joanneum.at/browse/EEX-274)
-- Provision of a development browser plugin installable either from source or from the chrome web store (UP) [JIRA 265 - solved ](https://digital-jira.joanneum.at/browse/EEX-265) 
+- ~~Browser Plugin update including entity centric information needs (locations, organisations, persons, categories) (UP)~~ [JIRA 264 - solved](https://digital-jira.joanneum.at/browse/EEX-264)
+  - ~~link augementation~~
+  - ~~paragraph detection~~
+  - ~~entity service (also retrieve type of entities)~~ [JIRA 274 - solved] (https://digital-jira.joanneum.at/browse/EEX-274)
+- ~~Provision of a development browser plugin installable either from source or from the chrome web store (UP)~~ [JIRA 265 - solved ](https://digital-jira.joanneum.at/browse/EEX-265) 
 
 ## WP 3
-- Analysis of query strategies and definition of a query strategy (MEN)
-  - List of search fields supported by each partner's API
-- Partner Badge extension with additional information (MEN)
-- Analyse source selection feedback from partner guide (MEN)
-- Finish Query Expansion and Diversity Analysis  (KC)
+- ~~Analysis of query strategies and definition of a query strategy~~ (MEN)
+  - ~~List of search fields supported by each partner's API~~
+- ~~Partner Badge extension with additional information~~ (MEN)
+- ~~Analyse source selection feedback from partner guide~~ (MEN)
+- ~~Finish Query Expansion and Diversity Analysis~~  (KC)
 - Finish Block Diversity (KC) 
 - Deployment of a standalone federated recommender (KC) 
-- **Proposal for a new return format** (KC)
-- **Update of the development version recommender** (KC)
+- ~~Proposal for a new return format~~ (KC)
+- ~~Update of the development version recommender~~ (KC)
 
 ## WP 4
-- Proposal for implementing the visualisation detail call (JR-DIG) [JIRA 273](https://digital-jira.joanneum.at/browse/EEX-273)
+- ~~Proposal for implementing the visualisation detail call (JR-DIG)~~ [JIRA 273](https://digital-jira.joanneum.at/browse/EEX-273)
 - Check mapping of KBL-AMBL metadata [JIRA 206] (https://digital-jira.joanneum.at/browse/EEX-206)
 - KIM thumbnails [JIRA 271] (https://digital-jira.joanneum.at/browse/EEX-271)
 - Recommender always returns language "de" for Econbiz contents [JIRA 216] (https://digital-jira.joanneum.at/browse/EEX-216)
