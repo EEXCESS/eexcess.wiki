@@ -34,7 +34,7 @@ This page gives an overview over the different milestones and planned releases f
 - Implementation of the getRegisteredPartners on the Privacy Proxy [JIRA 263](https://digital-jira.joanneum.at/browse/EEX-263). 
 
 ## WP7 
-- [Getting started Guide for new Partners](https://docs.google.com/document/d/1YMOiWEeXy9Iu_3g0YxGpwbrjLhnMSynVK7RkmK169Vo/edit#heading=h.hyliucegegra)
+- ~~[Getting started Guide for new Partners](https://docs.google.com/document/d/1YMOiWEeXy9Iu_3g0YxGpwbrjLhnMSynVK7RkmK169Vo/edit#heading=h.hyliucegegra)~~
 
 # Milestone End May  
 ## WP 3
