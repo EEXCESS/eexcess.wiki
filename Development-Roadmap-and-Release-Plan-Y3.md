@@ -38,9 +38,9 @@ This page gives an overview over the different milestones and planned releases f
 
 # Milestone End May  
 ## WP 3
-- Resubmit D3.2 (KC, MEN)
+- ~~Resubmit D3.2 (KC, MEN)~~
 - Step-2-step guide on how to implement a new partner recommender (MEN)
-- Current status of narrative paths (MEN)
+- ~~Current status of narrative paths (MEN)~~
 - Getting started guide experiment: reproduce partners' results in Federated Recommender (MEN)
 
 ## WP 6
