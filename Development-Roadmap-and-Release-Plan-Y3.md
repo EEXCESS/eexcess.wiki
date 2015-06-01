@@ -80,7 +80,7 @@ This page gives an overview over the different milestones and planned releases f
 - Alpha version of new interaction concept for the browser plugin
 
 ## WP 3
-- Implementation of the new return format of the Federated Recommender (KC)
+- ~~Implementation of the new return format of the Federated Recommender~~ (KC)
 - Alpha Deployment of Federated Recommender (KC/JRDIG)
 
 ## WP4
@@ -113,7 +113,6 @@ This page gives an overview over the different milestones and planned releases f
 - Final version of the Google Docs plugin (UP)
 
 ## WP 3
-- Implementation of the new return format of the Federated Recommender (KC)
 - Final Deployment of Federated Recommender (KC/JRDIG)
 - Deployment of narrative paths demonstrator at labs.mendeley.com (MEN)
 
