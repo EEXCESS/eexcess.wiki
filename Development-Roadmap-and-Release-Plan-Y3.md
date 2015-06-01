@@ -24,8 +24,6 @@ This page gives an overview over the different milestones and planned releases f
 - ~~Proposal for implementing the visualisation detail call (JR-DIG)~~ [JIRA 273](https://digital-jira.joanneum.at/browse/EEX-273)
 - ~~Check mapping of KBL-AMBL metadata [JIRA 206] (https://digital-jira.joanneum.at/browse/EEX-206)~~
 - ~~KIM thumbnails [JIRA 271] (https://digital-jira.joanneum.at/browse/EEX-271)~~
-- Recommender always returns language "de" for Econbiz contents [JIRA 216] (https://digital-jira.joanneum.at/browse/EEX-216)
-
 
 ## WP 6 
 - Finish the implementation of the new version of the user profile GUI (Google Chrome extension). 
@@ -85,6 +83,7 @@ This page gives an overview over the different milestones and planned releases f
 
 ## WP4
 - Implementation of enrichment - next version (JR-DIG)
+- Recommender always returns language "de" for Econbiz contents [JIRA 216] (https://digital-jira.joanneum.at/browse/EEX-216)
 
 # Milestone 1st September
 [JIRA for this milestone] (https://digital-jira.joanneum.at/browse/EEX/fixforversion/13515/)
