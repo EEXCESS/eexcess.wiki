@@ -23,7 +23,7 @@ This page gives an overview over the different milestones and planned releases f
 ## WP 4
 - ~~Proposal for implementing the visualisation detail call (JR-DIG)~~ [JIRA 273](https://digital-jira.joanneum.at/browse/EEX-273)
 - ~~Check mapping of KBL-AMBL metadata [JIRA 206] (https://digital-jira.joanneum.at/browse/EEX-206)~~
-- KIM thumbnails [JIRA 271] (https://digital-jira.joanneum.at/browse/EEX-271)
+- ~~KIM thumbnails [JIRA 271] (https://digital-jira.joanneum.at/browse/EEX-271)~~
 - Recommender always returns language "de" for Econbiz contents [JIRA 216] (https://digital-jira.joanneum.at/browse/EEX-216)
 
 
