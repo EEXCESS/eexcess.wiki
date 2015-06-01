@@ -17,7 +17,7 @@ This page gives an overview over the different milestones and planned releases f
 - ~~Analyse source selection feedback from partner guide~~ (MEN)
 - ~~Finish Query Expansion and Diversity Analysis~~  (KC)
 - Finish Block Diversity (KC) 
-- ~~Deployment of a standalone federated recommender (KC) 
+- ~~Deployment of a standalone federated recommender~~ (KC) 
 - ~~Proposal for a new return format~~ (KC)
 - ~~Update of the development version recommender~~ (KC)
 
