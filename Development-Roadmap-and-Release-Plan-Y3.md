@@ -16,7 +16,6 @@ This page gives an overview over the different milestones and planned releases f
 - ~~Partner Badge extension with additional information~~ (MEN)
 - ~~Analyse source selection feedback from partner guide~~ (MEN)
 - ~~Finish Query Expansion and Diversity Analysis~~  (KC)
-- Finish Block Diversity (KC) 
 - ~~Deployment of a standalone federated recommender~~ (KC) 
 - ~~Proposal for a new return format~~ (KC)
 - ~~Update of the development version recommender~~ (KC)
@@ -42,6 +41,7 @@ This page gives an overview over the different milestones and planned releases f
 - Step-2-step guide on how to implement a new partner recommender (MEN)
 - ~~Current status of narrative paths (MEN)~~
 - Getting started guide experiment: reproduce partners' results in Federated Recommender (MEN)
+- Finish Block Diversity (KC) 
 
 ## WP 6
 - Integrate the new user profile data in the query generation process. 
