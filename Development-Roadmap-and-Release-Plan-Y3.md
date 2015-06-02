@@ -53,7 +53,7 @@ This page gives an overview over the different milestones and planned releases f
 - ~~First Client Modularization (UP) [JIRA 270](https://digital-jira.joanneum.at/browse/EEX-270)~~
 - Provide a design and clickable prototype for the new UI interaction design (UP) [JIRA 266] (https://digital-jira.joanneum.at/browse/EEX-266)
 - create default thumbnail images (UP) [JIRA 277] (https://digital-jira.joanneum.at/browse/EEX-277), client-side overlay with provider logo 
-- implement new recommender format (should be defined by WP3 before until end of May)
+- implement new recommender format (should be defined by WP3 before until end of May) [JIRA-284] (https://digital-jira.joanneum.at/browse/EEX-284)
 
 ## WP 3
 - Source Selection using Word-Net Categories (KC)
