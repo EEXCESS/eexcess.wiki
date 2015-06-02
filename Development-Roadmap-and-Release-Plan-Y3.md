@@ -74,7 +74,7 @@ This page gives an overview over the different milestones and planned releases f
 [JIRA for this milestone] (https://digital-jira.joanneum.at/browse/EEX/fixforversion/14120/)
 
 ## WP 2/5
-- Finished Client Modularization (UP) [JIRA 270](https://digital-jira.joanneum.at/browse/EEX-270)
+- ~~Finished Client Modularization (UP) [JIRA 270](https://digital-jira.joanneum.at/browse/EEX-270) (discussed and agreed in Lisbon)~~
 - Alpha version of new interaction concept for the browser plugin
 
 ## WP 3
