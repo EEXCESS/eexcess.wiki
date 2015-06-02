@@ -89,7 +89,7 @@ This page gives an overview over the different milestones and planned releases f
 [JIRA for this milestone] (https://digital-jira.joanneum.at/browse/EEX/fixforversion/13515/)
 
 ## WP 2/5
-- Beta version of new interaction concept for the browser plugin (UP)
+- Beta version of new interaction concept for the browser plugin (UP) [JIRA-287] (https://digital-jira.joanneum.at/browse/EEX-287)
 - Visualisation for the browser plugin (KNOW)
 - Alpha Version of Google Docs Plugin (UP) [JIRA-282] (https://digital-jira.joanneum.at/browse/EEX-282)
 
