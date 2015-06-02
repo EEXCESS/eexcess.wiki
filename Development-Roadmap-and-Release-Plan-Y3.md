@@ -16,8 +16,8 @@ This page gives an overview over the different milestones and planned releases f
 - ~~Partner Badge extension with additional information~~ (MEN)
 - ~~Analyse source selection feedback from partner guide~~ (MEN)
 - ~~Finish Query Expansion and Diversity Analysis~~  (KC)
-- ~~Deployment of a standalone federated recommender at kc~~ (KC)[base-Url](http://eexcess-demo.know-center.tugraz.at/) 
-- ~~Proposal for a new return format~~ (KC)[doc](https://github.com/EEXCESS/documentation/blob/master/result-format-proposal.md)
+- ~~Deployment of a standalone federated recommender at kc~~ (KC) [base-Url](http://eexcess-demo.know-center.tugraz.at/) 
+- ~~Proposal for a new return format~~ (KC) [doc](https://github.com/EEXCESS/documentation/blob/master/result-format-proposal.md)
 - ~~Update of the development version recommender~~ (KC)
 
 ## WP 4
