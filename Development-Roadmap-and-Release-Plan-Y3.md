@@ -91,7 +91,7 @@ This page gives an overview over the different milestones and planned releases f
 ## WP 2/5
 - Beta version of new interaction concept for the browser plugin (UP)
 - Visualisation for the browser plugin (KNOW)
-- Alpha Version of Google Docs Plugin (UP)
+- Alpha Version of Google Docs Plugin (UP) [JIRA-282] (https://digital-jira.joanneum.at/browse/EEX-282)
 
 ## WP 3
 - Beta Deployment of the Federated Recommender
@@ -109,7 +109,7 @@ This page gives an overview over the different milestones and planned releases f
 
 ## WP 2/5
 - Final version for the browser plugin including visualisations and new interaction concepts (KNOW, UP)
-- Final version of the Google Docs plugin (UP)
+- Final version of the Google Docs plugin (UP) [JIRA-269] (https://digital-jira.joanneum.at/browse/EEX-269)
 
 ## WP 3
 - Final Deployment of Federated Recommender (KC/JRDIG)
