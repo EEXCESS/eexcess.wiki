@@ -26,9 +26,9 @@ This page gives an overview over the different milestones and planned releases f
 - ~~KIM thumbnails [JIRA 271] (https://digital-jira.joanneum.at/browse/EEX-271)~~
 
 ## WP 6 
-- Finish the implementation of the new version of the user profile GUI (Google Chrome extension). 
+- ~~Finish the implementation of the new version of the user profile GUI (Google Chrome extension). ~~
 - Documentation of the code  of the user profile GUI (using [YUIDoc](http://yui.github.io/yuidoc/)). 
-- Implementation of the getRegisteredPartners on the Privacy Proxy [JIRA 263](https://digital-jira.joanneum.at/browse/EEX-263). 
+- ~~Implementation of the getRegisteredPartners on the Privacy Proxy [JIRA 263](https://digital-jira.joanneum.at/browse/EEX-263).~~
 
 ## WP7 
 - ~~[Getting started Guide for new Partners](https://docs.google.com/document/d/1YMOiWEeXy9Iu_3g0YxGpwbrjLhnMSynVK7RkmK169Vo/edit#heading=h.hyliucegegra)~~
@@ -43,8 +43,8 @@ This page gives an overview over the different milestones and planned releases f
 
 ## WP 6
 - Integrate the new user profile data in the query generation process. 
-- Start the implementation of the new Privacy Proxy (composed of a receiver and an issuer). 
-- Start the implementation of the unlinkability protocol. 
+- ~~Start the implementation of the new Privacy Proxy (composed of a receiver and an issuer).~~ -> Change of plan: implementation of the indistinguishability protocol first. 
+- ~~Start the implementation of the unlinkability protocol.~~ -> Change of plan: implementation of the indistinguishability protocol first. 
 
 # Milestone 1st June
 [JIRA for this milestone] (https://digital-jira.joanneum.at/browse/EEX/fixforversion/14119/)
@@ -65,8 +65,12 @@ This page gives an overview over the different milestones and planned releases f
 - Add Mapping for license [JIRA 173] (https://digital-jira.joanneum.at/browse/EEX-173)
 
 ## WP 6
-- Deployment of the new Privacy Proxy. 
-- (Integration of the unlinkability protocol.) 
+- Modify the Chrome extension (change the age attribute). 
+- Integrate the new user profile data in the query generation process. 
+- Finnish to documentation of the Chrome extension code. 
+- Implementation of a simplified version of the indistinguishability protocol. 
+-- hello
+-- fezj
 
 ## WP 7 
 
