@@ -65,12 +65,12 @@ This page gives an overview over the different milestones and planned releases f
 - Add Mapping for license [JIRA 173] (https://digital-jira.joanneum.at/browse/EEX-173)
 
 ## WP 6
-- Modify the Chrome extension (change the age attribute). 
+- Update the user profile UI of the Chrome extension. 
 - Integrate the new user profile data in the query generation process. 
-- Finnish to documentation of the Chrome extension code. 
+- Finish the documentation of the Chrome extension code. 
 - Update the responseJSON method (recommendation) to ensure compatibility between the two JSON formats.
-- Implement the splitQuery and mergeResult methods
-- Implementation of a simplified version of the indistinguishability protocol. 
+- Implement the splitQuery and mergeResult methods.
+- Implement a simplified version of the indistinguishability protocol. 
 - Create the methods to allow the OPTIONS method calls. 
 
 ## WP 7 
