@@ -69,8 +69,8 @@ This page gives an overview over the different milestones and planned releases f
 - Integrate the new user profile data in the query generation process. 
 - Finnish to documentation of the Chrome extension code. 
 - Implementation of a simplified version of the indistinguishability protocol. 
--- hello
--- fezj
++ hello
+* fezj
 
 ## WP 7 
 
