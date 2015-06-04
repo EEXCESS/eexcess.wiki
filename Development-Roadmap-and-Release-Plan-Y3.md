@@ -65,7 +65,7 @@ This page gives an overview over the different milestones and planned releases f
 - Add Mapping for license [JIRA 173] (https://digital-jira.joanneum.at/browse/EEX-173)
 
 ## WP 6
-- Update the user profile UI of the Chrome extension. 
+- ~~Update the user profile UI of the Chrome extension.~~
 - Integrate the new user profile data in the query generation process. 
 - Finish the documentation of the Chrome extension code. 
 - Update the responseJSON method (recommendation) to ensure compatibility between the two JSON formats.
