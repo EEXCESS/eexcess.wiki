@@ -68,9 +68,10 @@ This page gives an overview over the different milestones and planned releases f
 - Modify the Chrome extension (change the age attribute). 
 - Integrate the new user profile data in the query generation process. 
 - Finnish to documentation of the Chrome extension code. 
+- Update the responseJSON method (recommendation) to ensure compatibility between the two JSON formats.
+- Implement the splitQuery and mergeResult methods
 - Implementation of a simplified version of the indistinguishability protocol. 
-+ hello
-* fezj
+- Create the methods to allow the OPTIONS method calls. 
 
 ## WP 7 
 
