@@ -66,6 +66,7 @@ This page gives an overview over the different milestones and planned releases f
 
 ## WP 6
 - ~~Update the user profile UI of the Chrome extension.~~
+- Merge the legacy code (from `hackathon`) with the new version (`chrome-extension`).
 - Integrate the new user profile data in the query generation process. 
 - Finish the documentation of the Chrome extension code. 
 - Update the responseJSON method (recommendation) to ensure compatibility between the two JSON formats.
