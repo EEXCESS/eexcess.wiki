@@ -72,7 +72,7 @@ This page gives an overview over the different milestones and planned releases f
 - Implement a simplified version of the indistinguishability protocol. 
   - Update the responseJSON method (recommendation) to ensure compatibility between the two JSON formats.
   - Implement the splitQuery and mergeResult methods.
-- Create the methods to allow the OPTIONS method calls. 
+- Create the methods to allow the OPTIONS method calls [EEX 263] (https://digital-jira.joanneum.at/browse/EEX-263).
 
 ## WP 7 
 
