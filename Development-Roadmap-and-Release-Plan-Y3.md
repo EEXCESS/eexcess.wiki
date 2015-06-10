@@ -73,10 +73,10 @@ This page gives an overview over the different milestones and planned releases f
 - ~~Merge the legacy code (from `hackathon`) with the new version (`chrome-extension`).~~
   - ~~Get rid of unnecessary dependencies.~~
 - ~~Finish the documentation of the Chrome extension code.~~ 
-- Implement a simplified version of the indistinguishability protocol (Privacy Proxy): 
+- Implement a simplified version of the indistinguishability protocol (Privacy Proxy side): 
   - ~~Update the getRecommendations method (recommendation) to ensure compatibility between the two JSON formats.~~
   - ~~Implement the splitQuery and mergeResult methods.~~
-- Implement a simplified version the indistinguishability protocol (Chrome extension):
+- Implement a simplified version the indistinguishability protocol (client sidee):
   - ~~Implement a dummy obfuscation mechanism to generate fake queries.~~
   - Implement an advanced obfuscation mechanism using a dummy group profile. 
 - ~~Create the methods to allow the OPTIONS method calls [EEX 263] (https://digital-jira.joanneum.at/browse/EEX-263).~~
@@ -97,6 +97,11 @@ This page gives an overview over the different milestones and planned releases f
 ## WP4
 - Implementation of enrichment - next version (JR-DIG)
 - Recommender always returns language "de" for Econbiz contents [JIRA 216] (https://digital-jira.joanneum.at/browse/EEX-216)
+
+## WP6
+- Implement an advanced version of the indistinguishability protocol (Privacy Proxy side):
+  - Implement the mechanism to build the group profile. 
+  - Implement the mechanism to pass the group profile from the proxy to the client. 
 
 # Milestone 1st September
 [JIRA for this milestone] (https://digital-jira.joanneum.at/browse/EEX/fixforversion/13515/)
