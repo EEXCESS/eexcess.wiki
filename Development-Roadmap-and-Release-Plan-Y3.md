@@ -67,12 +67,15 @@ This page gives an overview over the different milestones and planned releases f
 ## WP 6
 - ~~Update the user profile UI of the Chrome extension.~~
 - ~~Merge the legacy code (from `hackathon`) with the new version (`chrome-extension`).~~
+  - ~~Get rid of unnecessary dependencies.~~
 - Integrate the new user profile data in the query generation process. 
 - ~~Finish the documentation of the Chrome extension code.~~ 
-- Implement a simplified version of the indistinguishability protocol on the Privacy Proxy. 
+- Implement a simplified version of the indistinguishability protocol (Privacy Proxy): 
   - ~~Update the getRecommendations method (recommendation) to ensure compatibility between the two JSON formats.~~
   - ~~Implement the splitQuery and mergeResult methods.~~
-- ~Create the methods to allow the OPTIONS method calls [EEX 263] (https://digital-jira.joanneum.at/browse/EEX-263).~~
+- Implement a simplified version the indistinguishability protocol (Chrome extension):
+  - Implement a dummy method to generate fake queries.
+- ~~Create the methods to allow the OPTIONS method calls [EEX 263] (https://digital-jira.joanneum.at/browse/EEX-263).~~
 
 ## WP 7 
 
