@@ -74,7 +74,8 @@ This page gives an overview over the different milestones and planned releases f
   - ~~Update the getRecommendations method (recommendation) to ensure compatibility between the two JSON formats.~~
   - ~~Implement the splitQuery and mergeResult methods.~~
 - Implement a simplified version the indistinguishability protocol (Chrome extension):
-  - Implement a dummy method to generate fake queries.
+  - ~~Implement a dummy obfuscation mechanism to generate fake queries.~~
+  - Implement an advanced obfuscation mechanism using a dummy group profile. 
 - ~~Create the methods to allow the OPTIONS method calls [EEX 263] (https://digital-jira.joanneum.at/browse/EEX-263).~~
 
 ## WP 7 
