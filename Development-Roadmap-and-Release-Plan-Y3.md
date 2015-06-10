@@ -116,7 +116,7 @@ This page gives an overview over the different milestones and planned releases f
 ## WP 2/5
 - Final version for the browser plugin including visualisations and new interaction concepts (KNOW, UP)
 - Final version of the Google Docs plugin (UP) [JIRA-269] (https://digital-jira.joanneum.at/browse/EEX-269)
-
+- Test prototype for content creation [JIRA-296] (https://digital-jira.joanneum.at/browse/EEX-296)
 ## WP 3
 - Final Deployment of Federated Recommender (KC/JRDIG)
 - Deployment of narrative paths demonstrator at labs.mendeley.com (MEN)
