@@ -62,7 +62,7 @@ This page gives an overview over the different milestones and planned releases f
 ## WP 4
 - ~~Implementation and documentation of the detail-call for visualisations (JR-DIG)~~
   - ~~Replace RDF with a referrer pattern [JIRA 260] (https://digital-jira.joanneum.at/browse/EEX-260)~~
-- Add Mapping for license [JIRA 173] (https://digital-jira.joanneum.at/browse/EEX-173)
+- ~~Add Mapping for license [JIRA 173] (https://digital-jira.joanneum.at/browse/EEX-173)~~
 
 ## WP 6
 - Update the user profile UI of the Chrome extension to: 
