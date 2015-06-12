@@ -60,8 +60,8 @@ This page gives an overview over the different milestones and planned releases f
 - First limited evaluation of the result re-ranking and blocking approach
 
 ## WP 4
-- Implementation and documentation of the detail-call for visualisations (JR-DIG)
-  - Replace RDF with a referrer pattern [JIRA 260] (https://digital-jira.joanneum.at/browse/EEX-260)
+- ~~Implementation and documentation of the detail-call for visualisations (JR-DIG)~~
+  - ~~Replace RDF with a referrer pattern [JIRA 260] (https://digital-jira.joanneum.at/browse/EEX-260)~~
 - Add Mapping for license [JIRA 173] (https://digital-jira.joanneum.at/browse/EEX-173)
 
 ## WP 6
