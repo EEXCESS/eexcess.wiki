@@ -52,8 +52,8 @@ This page gives an overview over the different milestones and planned releases f
 ## WP 2/5
 - ~~First Client Modularization (UP) [JIRA 270](https://digital-jira.joanneum.at/browse/EEX-270)~~
 - ~~Provide a design for the new UI interaction design (UP) [JIRA 266] (https://digital-jira.joanneum.at/browse/EEX-266)~~
-- create default thumbnail images (UP) [JIRA 277] (https://digital-jira.joanneum.at/browse/EEX-277), client-side overlay with provider logo 
-- implement new recommender format (should be defined by WP3 before until end of May) [JIRA-284] (https://digital-jira.joanneum.at/browse/EEX-284)
+_- create default thumbnail images (UP) [JIRA 277] (https://digital-jira.joanneum.at/browse/EEX-277), client-side overlay with provider logo (rescheduled) _
+_- implement new recommender format (should be defined by WP3 before until end of May) [JIRA-284] (https://digital-jira.joanneum.at/browse/EEX-284) (rescheduled)_
 
 ## WP 3
 - Source Selection using Word-Net Categories (KC)
@@ -88,6 +88,8 @@ This page gives an overview over the different milestones and planned releases f
 
 ## WP 2/5
 - ~~Finished Client Modularization (UP) [JIRA 270](https://digital-jira.joanneum.at/browse/EEX-270) (discussed and agreed in Lisbon)~~
+- create default thumbnail images (UP) [JIRA 277] (https://digital-jira.joanneum.at/browse/EEX-277), client-side overlay with provider logo 
+- implement new recommender format (should be defined by WP3 before until end of May) [JIRA-284] (https://digital-jira.joanneum.at/browse/EEX-284)
 - Alpha version of new interaction concept for the browser plugin
 
 ## WP 3
