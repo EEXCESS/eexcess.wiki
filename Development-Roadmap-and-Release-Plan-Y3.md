@@ -88,6 +88,7 @@ This page gives an overview over the different milestones and planned releases f
 
 ## WP 2/5
 - ~~Finished Client Modularization (UP) [JIRA 270](https://digital-jira.joanneum.at/browse/EEX-270) (discussed and agreed in Lisbon)~~
+- move visualisations to modularised version of browser extension (KC)
 - create default thumbnail images (UP) [JIRA 277] (https://digital-jira.joanneum.at/browse/EEX-277), client-side overlay with provider logo 
 - implement new recommender format (should be defined by WP3 before until end of May) [JIRA-284] (https://digital-jira.joanneum.at/browse/EEX-284)
 - Alpha version of new interaction concept for the browser plugin
