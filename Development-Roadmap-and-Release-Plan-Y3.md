@@ -37,9 +37,8 @@ This page gives an overview over the different milestones and planned releases f
 ## WP 3
 - ~~Resubmit D3.2 (KC, MEN)~~
 - ~~Current status of narrative paths (MEN)~~
-- Getting started guide experiment: reproduce partners' results in Federated Recommender (MEN)
-- Finish Block Diversity (KC)
-- Step-2-step guide on how to implement a new partner recommender (MEN) 
+- ~~Getting started guide experiment: reproduce partners' results in Federated Recommender (MEN)~~
+
 
 ## WP 6
 - ~~Start the implementation of the new Privacy Proxy (composed of a receiver and an issuer).~~ -> Change of plan: implementation of the indistinguishability protocol first. 
@@ -58,6 +57,8 @@ This page gives an overview over the different milestones and planned releases f
 ## WP 3
 - Source Selection using Word-Net Categories (KC)
 - First limited evaluation of the result re-ranking and blocking approach
+- Finish Block Diversity (KC)
+- Step-2-step guide on how to implement a new partner recommender (MEN) 
 
 ## WP 4
 - ~~Implementation and documentation of the detail-call for visualisations (JR-DIG)~~
