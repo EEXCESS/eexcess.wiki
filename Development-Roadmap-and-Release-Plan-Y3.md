@@ -36,15 +36,15 @@ This page gives an overview over the different milestones and planned releases f
 # Milestone End May  
 ## WP 3
 - ~~Resubmit D3.2 (KC, MEN)~~
-- Step-2-step guide on how to implement a new partner recommender (MEN)
 - ~~Current status of narrative paths (MEN)~~
 - Getting started guide experiment: reproduce partners' results in Federated Recommender (MEN)
-- Finish Block Diversity (KC) 
+- Finish Block Diversity (KC)
+- Step-2-step guide on how to implement a new partner recommender (MEN) 
 
 ## WP 6
-- Integrate the new user profile data in the query generation process. 
 - ~~Start the implementation of the new Privacy Proxy (composed of a receiver and an issuer).~~ -> Change of plan: implementation of the indistinguishability protocol first. 
 - ~~Start the implementation of the unlinkability protocol.~~ -> Change of plan: implementation of the indistinguishability protocol first. 
+- Integrate the new user profile data in the query generation process. 
 
 # Milestone 1st June
 [JIRA for this milestone] (https://digital-jira.joanneum.at/browse/EEX/fixforversion/14119/)
