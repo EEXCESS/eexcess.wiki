@@ -67,7 +67,7 @@ This page gives an overview over the different milestones and planned releases f
 ## WP 6
 - Update the user profile UI of the Chrome extension to: 
   - ~~Change `birth date` to `age range`.~~
-  - Introduce `k` (number of fake queries. 
+  - Introduce `k` (number of fake queries). 
   - Integrate the new user profile data in the query generation process. 
   - Handle the new request and result formats. 
 - ~~Merge the legacy code (from `hackathon`) with the new version (`chrome-extension`).~~
@@ -76,7 +76,7 @@ This page gives an overview over the different milestones and planned releases f
 - Implement a simplified version of the indistinguishability protocol (Privacy Proxy side): 
   - ~~Update the getRecommendations method (recommendation) to ensure compatibility between the two JSON formats.~~
   - ~~Implement the splitQuery and mergeResult methods.~~
-- Implement a simplified version the indistinguishability protocol (client sidee):
+- Implement a simplified version the indistinguishability protocol (client side):
   - ~~Implement a dummy obfuscation mechanism to generate fake queries.~~
   - Implement an advanced obfuscation mechanism using a dummy group profile. 
 - ~~Create the methods to allow the OPTIONS method calls [EEX 263] (https://digital-jira.joanneum.at/browse/EEX-263).~~
