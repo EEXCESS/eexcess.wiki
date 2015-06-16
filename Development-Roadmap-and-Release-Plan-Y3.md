@@ -43,7 +43,7 @@ This page gives an overview over the different milestones and planned releases f
 ## WP 6
 - ~~Start the implementation of the new Privacy Proxy (composed of a receiver and an issuer).~~ -> Change of plan: implementation of the indistinguishability protocol first. 
 - ~~Start the implementation of the unlinkability protocol.~~ -> Change of plan: implementation of the indistinguishability protocol first. 
-- Integrate the new user profile data in the query generation process. 
+- Integrate the new user profile data in the query generation process. -> Postponed to next month. 
 
 # Milestone 1st June
 [JIRA for this milestone] (https://digital-jira.joanneum.at/browse/EEX/fixforversion/14119/)
@@ -74,7 +74,7 @@ This page gives an overview over the different milestones and planned releases f
 - ~~Merge the legacy code (from `hackathon`) with the new version (`chrome-extension`).~~
   - ~~Get rid of unnecessary dependencies.~~
 - ~~Finish the documentation of the Chrome extension code.~~ 
-- Implement a simplified version of the indistinguishability protocol (Privacy Proxy side): 
+- ~~Implement a simplified version of the indistinguishability protocol (Privacy Proxy side):~~ 
   - ~~Update the getRecommendations method (recommendation) to ensure compatibility between the two JSON formats.~~
   - ~~Implement the splitQuery and mergeResult methods.~~
 - Implement a simplified version the indistinguishability protocol (client side):
