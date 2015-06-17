@@ -70,7 +70,7 @@ This page gives an overview over the different milestones and planned releases f
   - ~~Change `birth date` to `age range`.~~
   - Introduce `k` (number of fake queries). 
   - Integrate the new user profile data in the query generation process. 
-  - Handle the new request and result formats. 
+  - ~~Handle the new request and result formats.~~
 - ~~Merge the legacy code (from `hackathon`) with the new version (`chrome-extension`).~~
   - ~~Get rid of unnecessary dependencies.~~
 - ~~Finish the documentation of the Chrome extension code.~~ 
