@@ -55,10 +55,11 @@ This page gives an overview over the different milestones and planned releases f
 - _implement new recommender format (should be defined by WP3 before until end of May) [JIRA-284] (https://digital-jira.joanneum.at/browse/EEX-284) (rescheduled)_
 
 ## WP 3
-- Source Selection using Word-Net Categories (KC)
-- First limited evaluation of the result re-ranking and blocking approach
-- Finish Block Diversity (KC)
 - Step-2-step guide on how to implement a new partner recommender (MEN) 
+- ~~Alpha Deployment of Federated Recommender (KC/JRDIG)~~
+- ~~MUC paper written~~
+- ~~TIR paper camera ready version finished~~
+- ~~CLEF paper accepted~~
 
 ## WP 4
 - ~~Implementation and documentation of the detail-call for visualisations (JR-DIG)~~
@@ -99,7 +100,11 @@ This page gives an overview over the different milestones and planned releases f
 
 ## WP 3
 - ~~Implementation of the new return format of the Federated Recommender~~ (KC)
-- Alpha Deployment of Federated Recommender (KC/JRDIG)
+- Source Selection using Language (KC)
+- First limited evaluation of the result re-ranking and blocking approach (KC)
+- Finish Block Diversity (KC)
+- Add Time Range To Secure User Profile (KC)
+- ResultList: document should contain query (KC)
 
 ## WP4
 - Implementation of enrichment - next version (JR-DIG)
