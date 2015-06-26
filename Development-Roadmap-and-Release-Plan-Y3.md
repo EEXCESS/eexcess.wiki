@@ -103,9 +103,9 @@ This page gives an overview over the different milestones and planned releases f
 - Source Selection using Language (KC)
 - First limited evaluation of the result re-ranking and blocking approach (KC)
 - Finish Block Diversity (KC)
-- Add Time Range To Secure User Profile (KC)
+- ~~Add Time Range To Secure User Profile (KC)~~
 - ResultList: document should contain query (KC)
-- Detailed API documentation
+- ~~Detailed API documentation~~
 
 ## WP4
 - Implementation of enrichment - next version (JR-DIG)
