@@ -111,7 +111,7 @@ This page gives an overview over the different milestones and planned releases f
 
 ## WP4
 - Implementation of enrichment - next version (JR-DIG)
-- Recommender always returns language "de" for Econbiz contents [JIRA 216] (https://digital-jira.joanneum.at/browse/EEX-216)
+- ~~Recommender always returns language "de" for Econbiz contents [JIRA 216] (https://digital-jira.joanneum.at/browse/EEX-216)~~
 
 ## WP6
 - Implement an advanced version of the indistinguishability protocol (Privacy Proxy side):
