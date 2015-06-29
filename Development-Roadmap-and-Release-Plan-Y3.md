@@ -104,7 +104,7 @@ This page gives an overview over the different milestones and planned releases f
 - ~~Source Selection using Language (KC)~~
 - ~~Add Time Range To Secure User Profile (KC)~~
 - ~~ResultList: document should contain query (KC)~~
-- ~~Detailed API documentation (KC)~~
+- ~~Detailed API documentation (KC)~~ [Doc](https://github.com/EEXCESS/documentation/blob/ResultFormatChange/json-exchange-format.md)
 - ~~MUC paper accepted (KC)~~
 - ~~CLEF paper camera ready version finished (KC)~~
 - ~~Deployment KC Demo Website (KC)~~  [KC-DEMO](http://eexcess-demo.know-center.tugraz.at)
