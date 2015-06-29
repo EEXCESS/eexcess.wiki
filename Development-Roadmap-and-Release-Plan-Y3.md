@@ -60,7 +60,7 @@ This page gives an overview over the different milestones and planned releases f
 - ~~MUC paper written~~
 - ~~TIR paper camera ready version finished~~
 - ~~CLEF paper accepted~~
-- ~~Deployment KC Demo Website~~
+
 
 ## WP 4
 - ~~Implementation and documentation of the detail-call for visualisations (JR-DIG)~~
@@ -107,6 +107,7 @@ This page gives an overview over the different milestones and planned releases f
 - ~~Detailed API documentation~~
 - ~~MUC paper accepted~~
 - ~~CLEF paper camera ready version finished~~
+- ~~Deployment KC Demo Website~~
 
 ## WP4
 - Implementation of enrichment - next version (JR-DIG)
