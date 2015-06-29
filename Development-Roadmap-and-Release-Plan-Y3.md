@@ -100,9 +100,7 @@ This page gives an overview over the different milestones and planned releases f
 
 ## WP 3
 - ~~Implementation of the new return format of the Federated Recommender~~ (KC)
-- Source Selection using Language (KC)
-- First limited evaluation of the result re-ranking and blocking approach (KC)
-- Finish Block Diversity (KC)
+- ~~Source Selection using Language (KC)~~
 - ~~Add Time Range To Secure User Profile (KC)~~
 - ~~ResultList: document should contain query (KC)~~
 - ~~Detailed API documentation~~
@@ -130,6 +128,8 @@ This page gives an overview over the different milestones and planned releases f
 - Beta Deployment of the Federated Recommender (KC)
 - Development version of narrative paths web plugin (MEN)
 - Source selection on Word-Net (KC)
+- First limited evaluation of the result re-ranking and blocking approach (KC)
+- Finish Block Diversity (KC)
 
 ## WP 6 
 - Integration of the indistinguishability protocol. 
