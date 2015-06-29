@@ -133,6 +133,10 @@ This page gives an overview over the different milestones and planned releases f
 - First limited evaluation of the result re-ranking and blocking approach (KC)
 - Finish Block Diversity (KC)
 
+## WP4
+- Implementation of enrichment - final version (JR-DIG) 
+- first version of ParterRecommenderSetupPage with use of maven archetype (JR-DIG)
+
 ## WP 6 
 - Integration of the indistinguishability protocol. 
 
@@ -151,6 +155,9 @@ This page gives an overview over the different milestones and planned releases f
 - Final Deployment of Federated Recommender (KC/JRDIG)
 - Deployment of narrative paths demonstrator at labs.mendeley.com (MEN)
 
+## WP4
+- BugFixes
+
 # Milestone 1st November
 [JIRA for this milestone] (https://digital-jira.joanneum.at/browse/EEX/fixforversion/13517/)
 
@@ -161,6 +168,8 @@ This page gives an overview over the different milestones and planned releases f
 - Bugfixes
 - Concept for a configurable Open Search Partner Recommender Platform
 
+## WP4
+- BugFixes
 
 ## WP 6 
 - Two switchable privacy proxies. One proxy that implements the unlinkable protocol and one proxy that is just a proxy. 
