@@ -135,6 +135,8 @@ This page gives an overview over the different milestones and planned releases f
 
 ## WP4
 - Implementation of enrichment - final version (JR-DIG) 
+- new Release of ConfigTool including new features: create/share project, data qualtity features
+- new version of data qualtity tools - input data qualtity, enriched data qualtity
 - first version of ParterRecommenderSetupPage with use of maven archetype (JR-DIG)
 
 ## WP 6 
