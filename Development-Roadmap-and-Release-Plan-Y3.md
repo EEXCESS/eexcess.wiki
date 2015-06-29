@@ -104,10 +104,10 @@ This page gives an overview over the different milestones and planned releases f
 - ~~Source Selection using Language (KC)~~
 - ~~Add Time Range To Secure User Profile (KC)~~
 - ~~ResultList: document should contain query (KC)~~
-- ~~Detailed API documentation~~
-- ~~MUC paper accepted~~
-- ~~CLEF paper camera ready version finished~~
-- ~~Deployment KC Demo Website~~
+- ~~Detailed API documentation (KC)~~
+- ~~MUC paper accepted (KC)~~
+- ~~CLEF paper camera ready version finished (KC)~~
+- ~~Deployment KC Demo Website (KC)~~  [KC-DEMO](http://eexcess-demo.know-center.tugraz.at)
 
 ## WP4
 - Implementation of enrichment - next version (JR-DIG)
