@@ -18,4 +18,5 @@ This is the EEXCESS Documentation Wiki for cross-component documentation. Detail
 - [Query Construction and Query Language](Query-Construction-and-Query-Language)
 
 ## Handbooks and HowTo's
- - [Integration of a New Data Provider](https://github.com/EEXCESS/eexcess/wiki/Integration-of-a-New-Data-Provider)
+- [Integration of a New Data Provider](https://github.com/EEXCESS/eexcess/wiki/Integration-of-a-New-Data-Provider)
+- [Implementation of a New Partner Recommender](https://github.com/EEXCESS/eexcess/wiki/Implementation-of-a-New-Partner-Recommender)
