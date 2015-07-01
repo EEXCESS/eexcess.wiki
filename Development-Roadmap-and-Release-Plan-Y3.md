@@ -56,7 +56,7 @@ This page gives an overview over the different milestones and planned releases f
 
 
 ## WP 3
-- Step-2-step guide on how to implement a new partner recommender (MEN) 
+- ~~Step-2-step guide on how to implement a new partner recommender (MEN) ~~
 - ~~Alpha Deployment of Federated Recommender (KC/JRDIG)~~
 - ~~MUC paper written~~
 - ~~TIR paper camera ready version finished~~
