@@ -123,7 +123,7 @@ This page gives an overview over the different milestones and planned releases f
   - Implement an advanced obfuscation mechanism using a dummy group profile (from previous month). 
   - Implement the mechanism to build the group profile. 
   - ~~Implement the mechanism to pass the group profile from the proxy to the client.~~
-Client side: 
+- Client side: 
   - Introduce `k` (number of fake queries) (from previous month). 
   - Integrate the new user profile data in the query generation process(from previous month). 
 
