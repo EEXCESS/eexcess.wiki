@@ -41,7 +41,7 @@ We denote this implementations as *PartnerConnector* and *QueryGenerator*.
 | ------------ |
 | <a name="fig1"></a> ![Invocation and workflow of a partner connector.](./resources/partner-connector-implementation-guide/partner-interaction.png "time diagram") |
 | Fig.1. Invocation and workflow of a partner connector. Highlighted parts need to be implemented.|
-
+![](https://github.com/EEXCESS/documentation/raw/master/resources/partner-connector-implementation-guide/partner-interaction.png)
 | Interfaces |
 | ------------ |
 | <a name="fig2"></a> ![Interfaces to be implemented.](./resources/partner-connector-implementation-guide/interfaces-vs-impl.png "derivation hierarchy") |
