@@ -96,7 +96,7 @@ This page gives an overview over the different milestones and planned releases f
 - URank integrated (KC)
 - URank ready for integration with ZBW. After the experience we can foresee integration with AMBL  (KC)
 - Data integration with external portal (KC)
-- ~~create default thumbnail images_ (UP) [JIRA 277] (https://digital-jira.joanneum.at/browse/EEX-277), client-side overlay with provider logo ~~
+- ~~create default thumbnail images (UP) [JIRA 277] (https://digital-jira.joanneum.at/browse/EEX-277), client-side overlay with provider logo~~
 - implement new recommender format (should be defined by WP3 before until end of May) [JIRA-284] (https://digital-jira.joanneum.at/browse/EEX-284)
    * ~~new format has been integrated in jarvis (the demo we showed in lisbon), some issues have been found and reported in git issue tracking~~
    * integration in standard browser extension still open (focusing on user interface components) 
