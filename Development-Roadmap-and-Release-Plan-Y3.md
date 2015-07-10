@@ -71,7 +71,6 @@ This page gives an overview over the different milestones and planned releases f
 ## WP 6
 - Update the user profile UI of the Chrome extension to: 
   - ~~Change `birth date` to `age range`.~~
-  - Introduce `k` (number of fake queries). -> Not finished yet (so moved to next month). 
   - Integrate the new user profile data in the query generation process. -> Not finished yet (so moved to next month). 
   - ~~Handle the new request and result formats.~~
 - ~~Merge the legacy code (from `hackathon`) with the new version (`chrome-extension`).~~
@@ -120,12 +119,11 @@ This page gives an overview over the different milestones and planned releases f
 
 ## WP6
 - Implement an advanced version of the indistinguishability protocol (Privacy Proxy side):
-  - Implement an advanced obfuscation mechanism using a dummy group profile (from previous month). 
+  - ~~Implement an advanced obfuscation mechanism using a dummy group profile (from previous month).~~ 
   - Implement the mechanism to build the group profile. 
   - ~~Implement the mechanism to pass the group profile from the proxy to the client.~~
 - Client side: 
-  - Introduce `k` (number of fake queries) (from previous month). 
-  - Integrate the new user profile data in the query generation process(from previous month). 
+  - Integrate the new user profile data in the query generation process (from previous month). 
 
 # Milestone 1st September
 [JIRA for this milestone] (https://digital-jira.joanneum.at/browse/EEX/fixforversion/13515/)
