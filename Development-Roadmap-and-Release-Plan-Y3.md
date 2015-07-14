@@ -96,9 +96,9 @@ This page gives an overview over the different milestones and planned releases f
 - URank ready for integration with ZBW. After the experience we can foresee integration with AMBL  (KC)
 - Data integration with external portal (KC)
 - ~~create default thumbnail images (UP) [JIRA 277] (https://digital-jira.joanneum.at/browse/EEX-277), client-side overlay with provider logo~~
-- implement new recommender format (should be defined by WP3 before until end of May) [JIRA-284] (https://digital-jira.joanneum.at/browse/EEX-284)
+- ~~implement new recommender format (should be defined by WP3 before until end of May) [JIRA-284] (https://digital-jira.joanneum.at/browse/EEX-284)~~
    * ~~new format has been integrated in jarvis (the demo we showed in lisbon), some issues have been found and reported in git issue tracking~~
-   * integration in standard browser extension still open (focusing on user interface components) 
+   * ~~integration in standard browser extension still open (focusing on user interface components)~~
 - ~~Alpha version of new interaction concept for the browser plugin (concept there, working on the interactive prototype)~~
    * ~~reasoning: found that it would be sensible to provide a structure for gui component integration in the tab panel first, i.e. currently architectural work (the tab panel, resizable and movable)~~
 - ~~google docs new prototype started (issue tracking in git), currently nearly all the features/issues requested from google reviewers have been solved~~
