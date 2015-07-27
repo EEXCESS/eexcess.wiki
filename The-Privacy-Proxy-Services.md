@@ -9,7 +9,7 @@ You can reach 3 types of service on the Privacy Proxy:
 ## Recommendation services
 
 - Get registered partners: 
-  - URL: `{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1/getRegisteredPartners`
+ - URL: `{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1/getRegisteredPartners`
 * Method: POST
 * Input: None
 * Output: JSON
