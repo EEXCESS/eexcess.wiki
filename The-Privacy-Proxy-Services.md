@@ -7,7 +7,7 @@ You can reach 3 types of service on the Privacy Proxy:
 
 ## Recommendation services
 
-```/getRegisteredPartners```
+`/getRegisteredPartners`
 
 You can reach this service by calling `{host}:{port}/eexcess-privacy-proxy/api/v1/recommend`. This service forwards the query to the Federated Recommender and return the recommendations. 
 It takes as input a POST request with JSON file (the format is describe in the documentation: [json exchange format](https://github.com/EEXCESS/documentation/wiki/json-exchange-format)) and return the answer as a JSON format.
