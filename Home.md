@@ -6,8 +6,7 @@ This is the EEXCESS Documentation Wiki for cross-component documentation. Detail
 
 - The [Recommender Rest Interface](Federated-Recommender-Service) describes the parameters and calls for our REST interface
 - [The request and response format](json-exchange-format) describes the format exchanged with the recommender
-- [The privacy proxy services](The-Privacy-Proxy-Services) describes the services made available on the privacy proxy. 
-- [Services reachable through the privacy proxies](The-Privacy-Proxy-Service) are described in this wiki page. This includes the recommender service, the logging service and the disambiguation service.
+- [Services reachable through the privacy proxies](The-Privacy-Proxy-Services) are described in this wiki page. This includes the recommender service, the logging service and the disambiguation service.
 - [A demo of the recommender](http://eexcess-demo.know-center.tugraz.at/#/) is provided by the Know-Center GmbH
 
 
