@@ -24,9 +24,9 @@ You can reach 3 types of service on the Privacy Proxy:
 
 # Logging services
 
-This service is used to log on the Privacy Proxy the interaction with the user. You can reach this service by calling `{host}:{port}/eexcess-privacy-proxy/api/v1/log/{InteractionType}`. Everything is described in the [documentation](Logging).
+This service is used to log on the Privacy Proxy the interaction with the user. You can reach this service by calling `{host}:{port}/eexcess-privacy-proxy/api/v1/log/{InteractionType}`. Everything is described in the [documentation](logging-on-privacy-proxy).
 
-`{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1//log/{InteractionType}`
+`{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1/log/{InteractionType}`
 
 # PEAS services
 
