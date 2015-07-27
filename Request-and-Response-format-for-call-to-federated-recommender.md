@@ -85,11 +85,11 @@ application/json
          "iso2":"de",
          /*Level of competence for weighting.*/
          /*Datatype: Double*/
-         "competenceLevel":0.1
+         "languageCompetenceLevel":0.1
       },
       {
          "iso2":"en",
-         "competenceLevel":0.1
+         "languageCompetenceLevel":0.1
       }
    ],
    /*Locations of the user. Results might be filtered depending on the locations. May be left empty.*/
