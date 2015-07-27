@@ -1,12 +1,10 @@
-# The Privacy Proxy Services
-
 You can reach 3 types of service on the Privacy Proxy:
 - Recommendation
 - Logging
 - PEAS
 - Miscellaneous
 
-## Recommendation services
+# Recommendation services
 
 - **Get registered partners.** 
  - URL: `{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1/getRegisteredPartners`, 
@@ -24,20 +22,20 @@ You can reach 3 types of service on the Privacy Proxy:
  - Input: JSON, 
  - Output: JSON. 
 
-## Logging services
+# Logging services
 
 This service is used to log on the Privacy Proxy the interaction with the user. You can reach this service by calling `{host}:{port}/eexcess-privacy-proxy/api/v1/log/{InteractionType}`. Everything is described in the [documentation](Logging).
 
 `{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1//log/{InteractionType}`
 
-## PEAS services
+# PEAS services
 
 You can reach this service by calling `{host}:{port}/eexcess-privacy-proxy/api/v1/disambiguate`. The service is used to suggest DBpedia categories when the user specifies interests on the profile page. It forwards the query to another REST API (hosted by Passau) that does the job and return suggestions of DBpedia-categories. 
 
 `{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1/getCliques`
 `{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1/getCoOccurrenceGraph`
 
-## Miscellaneous services
+# Miscellaneous services
 
 - The service is used to suggest DBpedia categories when the user specifies interests on the profile page. It forwards the query to another REST API (hosted by Passau) that does the job and return suggestions of DBpedia-categories.
 `{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1/disambiguate`
