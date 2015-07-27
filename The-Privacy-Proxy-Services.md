@@ -6,9 +6,9 @@ Four types of service are made available on the Privacy Proxy:
 
 # Recommendation services
 
-- **Get registered partners.** 
+- **Get registered partners.** This service forwards the request to the Federated Recommender and returns the list of partners currently registered with some statistics. 
  - URL: `{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1/getRegisteredPartners`, 
- - Method: POST, 
+ - Method: GET, 
  - Input: None, 
  - Output: JSON (see [documentation](Request-and-Response-format-for-call-to-federated-recommender-and-privacy-proxy#get-the-registered-partners-and-their-statistics)).
 
@@ -26,9 +26,7 @@ Four types of service are made available on the Privacy Proxy:
 
 # Logging services
 
-This service is used to log on the Privacy Proxy the interaction with the user. You can reach this service by calling `{host}:{port}/eexcess-privacy-proxy/api/v1/log/{InteractionType}`. Everything is described in the [documentation](logging-on-privacy-proxy).
-
-`{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1/log/{InteractionType}`
+This service is used to log on the Privacy Proxy the interaction with the user. It is accessible through `{server-url}/eexcess-privacy-proxy/api/v1/log/{InteractionType}`. All the details are given [here](logging-on-privacy-proxy). 
 
 # PEAS services
 
