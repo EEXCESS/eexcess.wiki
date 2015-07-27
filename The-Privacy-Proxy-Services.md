@@ -13,7 +13,7 @@ You can reach 3 types of service on the Privacy Proxy:
  - Method: POST, 
  - Input: None, 
  - Output: JSON. 
-- **Get recommendations.** This service forwards the query to the Federated Recommender and return the recommendations. Input and output formats are described in the [documentation](json-exchange-format). 
+- **Get recommendations.** This service forwards the query to the Federated Recommender and return the recommendations. Input and output formats are described in the [documentation](wiki/Request-and-Response-format-for-call-to-federated-recommender#request-and-response-formats-to-interact-with-the-privacy-proxy). 
  - URL: `{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1/recommend`
  - Method: POST, 
  - Input: JSON, 
