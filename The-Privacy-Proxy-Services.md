@@ -9,16 +9,20 @@ You can reach 3 types of service on the Privacy Proxy:
 ## Recommendation services
 
 - Get registered partners: 
- - URL: `{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1/getRegisteredPartners`
-* Method: POST
-* Input: None
-* Output: JSON
-
-- `{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1/recommend`
-- `{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1/getDetails`
-
-You can reach this service by calling `{host}:{port}/eexcess-privacy-proxy/api/v1/recommend`. This service forwards the query to the Federated Recommender and return the recommendations. 
-It takes as input a POST request with JSON file (the format is describe in the documentation: [json exchange format](https://github.com/EEXCESS/documentation/wiki/json-exchange-format)) and return the answer as a JSON format.
+ - URL: `{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1/getRegisteredPartners`, 
+ - Method: POST, 
+ - Input: None, 
+ - Output: JSON. 
+- Get recommendations: This service forwards the query to the Federated Recommender and return the recommendations. Input and output formats are described in the [documentation](json-exchange-format). 
+ - URL: `{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1/recommend`
+ - Method: POST, 
+ - Input: JSON, 
+ - Output: JSON. 
+- Get details: 
+ - URL: `{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1/getDetails`, 
+ - Method: POST, 
+ - Input: JSON, 
+ - Output: JSON. 
 
 ## Logging services
 
