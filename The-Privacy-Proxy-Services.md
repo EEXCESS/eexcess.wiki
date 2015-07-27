@@ -17,7 +17,7 @@ It takes as input a POST request with JSON file (the format is describe in the d
 
 ## Logging services
 
-This service is used to log on the Privacy Proxy the interaction with the user. You can reach this service by calling `{host}:{port}/eexcess-privacy-proxy/api/v1/log/{InteractionType}`. Everything is described in the documentation: [logging on privacy proxy](https://github.com/EEXCESS/documentation/wiki/logging-on-privacy-proxy).
+This service is used to log on the Privacy Proxy the interaction with the user. You can reach this service by calling `{host}:{port}/eexcess-privacy-proxy/api/v1/log/{InteractionType}`. Everything is described in the [documentation](Logging).
 
 `{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1//log/{InteractionType}`
 
@@ -30,5 +30,6 @@ You can reach this service by calling `{host}:{port}/eexcess-privacy-proxy/api/v
 
 ## Miscellaneous services
 
+- The service is used to suggest DBpedia categories when the user specifies interests on the profile page. It forwards the query to another REST API (hosted by Passau) that does the job and return suggestions of DBpedia-categories.
 `{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1/disambiguate`
 `{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1/categorysuggestion`
