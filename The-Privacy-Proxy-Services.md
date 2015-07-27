@@ -30,13 +30,28 @@ This service is used to log on the Privacy Proxy the interaction with the user. 
 
 # PEAS services
 
-You can reach this service by calling `{host}:{port}/eexcess-privacy-proxy/api/v1/disambiguate`. The service is used to suggest DBpedia categories when the user specifies interests on the profile page. It forwards the query to another REST API (hosted by Passau) that does the job and return suggestions of DBpedia-categories. 
+- ** Get co-occurrence graph.** This service returns the co-occurrence graph of query terms. It must be used wisely, as the result is potentially voluminous (caching the result is recommended). 
+ - URL: `{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1/getCoOccurrenceGraph`
+ - Method: GET, 
+ - Input: None, 
+ - Output: JSON (see [documentation](https://github.com/EEXCESS/peas#co-occurrence-graph)).
 
-`{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1/getCliques`
-`{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1/getCoOccurrenceGraph`
+- **Get maximal cliques.** This service returns the set of maximal cliques extracted from the co-occurrence graph. Similarly to the previous service, it should be used wisely. 
+ - URL: `{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1/getMaximalCliques`
+ - Method: GET, 
+ - Input: None, 
+ - Output: JSON (see [documentation](https://github.com/EEXCESS/peas#cliques)).
 
 # Miscellaneous services
 
-- The service is used to suggest DBpedia categories when the user specifies interests on the profile page. It forwards the query to another REST API (hosted by Passau) that does the job and return suggestions of DBpedia-categories.
-`{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1/disambiguate`
-`{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1/categorysuggestion`
+- **Suggests DBpedia categories.** This service is used to suggest DBpedia categories when the user specifies interests on the profile page. It forwards the query to another REST API (hosted by Passau) that does the job and return suggestions of DBpedia-categories. 
+ - URL: `{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1/categorysuggestion`
+ - Method: 
+ - Input: 
+ - Output: 
+
+- **To do.** 
+ - URL: `{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1/disambiguate`
+ - Method: 
+ - Input: 
+ - Output: 
