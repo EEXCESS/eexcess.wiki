@@ -1,4 +1,4 @@
-# The Privacy Proxy Service
+# The Privacy Proxy Services
 
 You can reach 3 types of service on the Privacy Proxy :
 * Recommender Service
