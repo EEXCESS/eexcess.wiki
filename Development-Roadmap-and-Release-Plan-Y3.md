@@ -129,7 +129,7 @@ This page gives an overview over the different milestones and planned releases f
 ## WP 2/5
 - Improvements in GDocs Plugin (UP)
   - completed all requirements from Google reviewer
-- FacetScape is modularized and scalable, can be tested in dev branch (https://github.com/EEXCESS/visualization-widgets/tree/develop) (UP)
+- FacetScape is modularized and scalable, can be tested in dev branch (https://github.com/EEXCESS/visualization-widgets/tree/develop) using examples/index.html (UP)
 - experiment on paragraph prediction, first promising results (UP)
 
 
