@@ -137,9 +137,9 @@ This page gives an overview over the different milestones and planned releases f
 - Alpha Version of Google Docs Plugin (UP) [JIRA-282] (https://digital-jira.joanneum.at/browse/EEX-282)
 
 ## WP 3
-- Beta Deployment of the Federated Recommender (KC)
+- ~~Beta Deployment of the Federated Recommender (KC)~~
 - Development version of narrative paths web plugin (MEN)
-- Source selection on Word-Net (KC)
+- ~~Source selection on Word-Net (KC)~~
 - First limited evaluation of the result re-ranking and blocking approach (KC)
 - Finish Block Diversity (KC)
 
