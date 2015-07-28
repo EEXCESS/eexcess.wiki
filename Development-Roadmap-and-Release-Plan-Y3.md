@@ -125,6 +125,14 @@ This page gives an overview over the different milestones and planned releases f
 - Client side: 
   - Integrate the new user profile data in the query generation process (from previous month). 
 
+# (Intermediate) Milestone 1st August
+## WP 2/5
+- Improvements in GDocs Plugin (UP)
+  - completed all requirements from Google reviewer
+- FacetScape is modularized and scalable, can be tested in dev branch (https://github.com/EEXCESS/visualization-widgets/tree/develop) (UP)
+- experiment on paragraph prediction, first promising results (UP)
+
+
 # Milestone 1st September
 [JIRA for this milestone] (https://digital-jira.joanneum.at/browse/EEX/fixforversion/13515/)
 
