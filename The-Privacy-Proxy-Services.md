@@ -49,7 +49,7 @@ This service is used to log on the Privacy Proxy the interaction with the user. 
 - **Suggests DBpedia categories.** This service is used to suggest DBpedia categories when the user specifies interests on the profile page. It forwards the query to another REST API (hosted by Passau) that does the job and return suggestions of DBpedia-categories. 
  - URL: `{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1/disambiguate`,
  - Method: POST,
- - Input: JSON (format: `{"input":"war", "language":"en"}`),
+ - Input: JSON (format: `javascript {"input":"war", "language":"en"}`),
  - Output: JSON.
 
 # Implementation
