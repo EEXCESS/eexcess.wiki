@@ -1,6 +1,6 @@
 # Services
 
-Four types of service are made available on the Privacy Proxy:
+Four types of service are made available on the [Privacy Proxy](https://github.com/EEXCESS/privacy-proxy):
 - Recommendation
 - Logging
 - PEAS
