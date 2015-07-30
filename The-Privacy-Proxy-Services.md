@@ -52,6 +52,3 @@ This service is used to log on the Privacy Proxy the interaction with the user. 
  - Input: JSON (format: `{"input":"war", "language":"en"}`),
  - Output: JSON.
 
-# Implementation
-
-In this section, we describe the technical details of the implementation of the privacy proxy. 
