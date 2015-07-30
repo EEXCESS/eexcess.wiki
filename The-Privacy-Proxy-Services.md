@@ -52,3 +52,14 @@ This service is used to log on the Privacy Proxy the interaction with the user. 
  - Input: JSON (format: `{"input":"war", "language":"en"}`),
  - Output: JSON.
 
+# Implementation
+
+In this section, we describe the technical details of the implementation of the privacy proxy. 
+
+## Query log
+
+When a request reaches the privacy proxy, in addition of being processed, it is stored in a query log. A query log is a file containing multiples lines. Each line corresponds to a query and contains two pieces of information: the timestamp (number of milliseconds between January 1st 1970 and the date the query was logged) and the keywords of the query. The query log is regularly flushed out (i.e., old queries are removed) to prevent it from becoming too voluminous and unexploitable. The configuration file (`/src/main/resources/config.properties`) contains several attributes to parametrize the management of the query log: 
+- `data.directory`: location of the query log file;
+- `data.queryLog`: name of the query log file;
+- `data.queryLog.delay`: desired delay (in milliseconds) between two flush-outs. 
+- `data.queryLog.window`: time window (in milliseconds) in which queries must belong to in order to be kept in the log when it is flushed out. 
