@@ -813,10 +813,10 @@ application/json
 }
 ```
 
-## Get the eexcess preview images if the media is not avaiable
+## Get the eexcess preview images if the media is not available
 GET: http://{SERVER}/eexcess-federated-recommender-web-service-1.0-SNAPSHOT/recommender/getPreviewImage?type={type}
 
-avaiable types {type}:other, unknown, text, audio, 3d, image, video
+available types {type}:other, unknown, text, audio, 3d, image, video
 
 Returns: image/png
 
