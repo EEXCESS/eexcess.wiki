@@ -815,8 +815,10 @@ application/json
 
 ## Get the eexcess preview images if the media is not avaiable
 GET: http://{SERVER}/eexcess-federated-recommender-web-service-1.0-SNAPSHOT/recommender/getPreviewImage?type={type}
+
 avaiable types {type}:other, unknown, text, audio, 3d, image, video
-image/png
+
+Returns: image/png
 
 # Request and Response formats to interact with the Privacy Proxy
 
