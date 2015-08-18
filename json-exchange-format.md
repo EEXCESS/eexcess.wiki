@@ -1,6 +1,9 @@
 # Request and Response format for call to federated recommender
 
-Notes: 
+This document is outdated. Please refer to (Request and Response format for the federated recommender and Privacy Proxy)[Request-and-Response-format-for-call-to-federated-recommender-and-privacy-proxy].
+
+
+~~Notes: 
 * In principle all fields are optional, and can be either not sent or left blank.
 
 ## request format:
@@ -334,3 +337,4 @@ Notes:
   "totalResults" : 12
 }
 ```
+~~
