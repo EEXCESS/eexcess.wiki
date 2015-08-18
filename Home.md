@@ -5,7 +5,7 @@ This is the EEXCESS Documentation Wiki for cross-component documentation. Detail
 ## Server Documentation
 
 - The [Recommender Rest Interface](Federated-Recommender-Service) describes the parameters and calls for our REST interface
-- [The request and response format](json-exchange-format) describes the format exchanged with the recommender
+- [The request and response format](Request-and-Response-format-for-call-to-federated-recommender-and-privacy-proxy) describes the format exchanged with the recommender
 - [Services reachable through the privacy proxy](The-Privacy-Proxy-Services) are described in this wiki page. 
 - [A demo of the recommender](http://eexcess-demo.know-center.tugraz.at/#/) is provided by the Know-Center GmbH
 
