@@ -1,6 +1,6 @@
 # Request and Response format for call to federated recommender
 
-This document is outdated. Please refer to (Request and Response format for the federated recommender and Privacy Proxy)[Request-and-Response-format-for-call-to-federated-recommender-and-privacy-proxy].
+**This document is outdated. Please refer to [Request and Response format for the federated recommender and Privacy Proxy](Request-and-Response-format-for-call-to-federated-recommender-and-privacy-proxy).**
 
 
 ~~Notes: 
