@@ -62,7 +62,7 @@ The query log is not accessible through any service, as it would jeopardize user
 
 ## Co-occurrence graph and Maximal cliques
 
-The privacy proxy offers [two services](https://github.com/EEXCESS/eexcess/wiki/The-Privacy-Proxy-Services#peas-services) to access the co-occurrence graph of keywords and maximal cliques within this graph:  The co-occurrence graph represents an privacy-preserving aggregated view of the query log (and so does the set of maximal cliques). The extraction of the co-occurrence graph is costly, and the computation of maximal cliques is even more complex. For this reason, the services do not provide up-to-date information. The co-occurrence graph and the maximal cliques are regularly computed and stored in cache. The following parameters of configuration file are used: 
+The privacy proxy offers [two services](https://github.com/EEXCESS/eexcess/wiki/The-Privacy-Proxy-Services#peas) to access the co-occurrence graph of keywords and maximal cliques within this graph:  The co-occurrence graph represents an privacy-preserving aggregated view of the query log (and so does the set of maximal cliques). The extraction of the co-occurrence graph is costly, and the computation of maximal cliques is even more complex. For this reason, the services do not provide up-to-date information. The co-occurrence graph and the maximal cliques are regularly computed and stored in cache. The following parameters of configuration file are used: 
 - `cache.directory`: location of the cache files;
 - `cache.coOccurrenceGraph`: name of the file containing the co-occurrence graph; 
 - `cache.cliques`: name of the file containing the co-occurrence graph; 
