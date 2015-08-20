@@ -53,7 +53,7 @@ This section describes the technical details of the implementation of the privac
 ## Query log
 
 When a request reaches the privacy proxy, in addition of being processed, it is stored in a query log. A query log is a file containing multiples lines. Each line corresponds to a query and contains two pieces of information: the timestamp (number of milliseconds between January 1st 1970 and the date the query was logged) and the keywords of the query. The query log is regularly flushed out (i.e., old queries are removed) to prevent it from becoming too voluminous and unexploitable. The configuration file (`/src/main/resources/config.properties`) contains several attributes to parametrize the management of the query log: 
-- `data.directory`: location of the query log file;
+- `data.directory`: location of the query log file (within the `catalina.base` folder);
 - `data.queryLog`: name of the query log file;
 - `data.queryLog.delay`: delay (in milliseconds) between two flush-outs;
 - `data.queryLog.window`: time window (in milliseconds) in which queries must belong to in order to be kept in the log when it is flushed out. 
@@ -63,7 +63,7 @@ The query log is not accessible through any service, as it would jeopardize user
 ## Co-occurrence graph and Maximal cliques
 
 The privacy proxy offers [two services](https://github.com/EEXCESS/eexcess/wiki/The-Privacy-Proxy-Services#peas) to access the co-occurrence graph of keywords and maximal cliques within this graph:  The co-occurrence graph represents an privacy-preserving aggregated view of the query log (and so does the set of maximal cliques). The extraction of the co-occurrence graph is costly, and the computation of maximal cliques is even more complex. For this reason, the services do not provide up-to-date information. The co-occurrence graph and the maximal cliques are regularly computed and stored in cache. The following parameters of configuration file are used: 
-- `cache.directory`: location of the cache files;
+- `cache.directory`: location of the cache files (within the `catalina.base` folder);
 - `cache.coOccurrenceGraph`: name of the file containing the co-occurrence graph; 
 - `cache.cliques`: name of the file containing the co-occurrence graph; 
 - `cache.delay`: delay (in milliseconds) between two updates of the caches. 
