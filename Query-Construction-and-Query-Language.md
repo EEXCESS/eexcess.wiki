@@ -1,6 +1,6 @@
 # "Query" Language - The EEXCESS Profile
 
-Being a recommender EEXCESS does not directly use a query language or queries themselves. The information need of the user is represented as a "[profile](https://github.com/EEXCESS/eexcess/wiki/json-exchange-format)" containing:
+Being a recommender EEXCESS does not directly use a query language or queries themselves. The information need of the user is represented as a "[profile](https://github.com/EEXCESS/eexcess/wiki/Request-and-Response-format-for-call-to-federated-recommender-and-privacy-proxy)" containing:
 
 1. Demographic and user information like name, address, languages, and interests
 2. Context information, i.e. information on the current situation of the user. This includes 
