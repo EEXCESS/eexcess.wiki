@@ -813,6 +813,12 @@ application/json
 }
 ```
 
+## Get the favIcons of the partners
+GET: http://{SERVER}/eexcess-federated-recommender-web-service-1.0-SNAPSHOT/recommender/getPartnerFavIcon?partnerId={systemID}
+{systemID}= the partners system ID which can be retrieved by calling getRegisteredPartners.
+
+Returns: image/png
+
 ## Get the eexcess preview images if the media is not available
 GET: http://{SERVER}/eexcess-federated-recommender-web-service-1.0-SNAPSHOT/recommender/getPreviewImage?type={type}
 
