@@ -2,12 +2,6 @@
 
 ## Recommendation
 
-- **Get registered partners.** This service forwards the request to the Federated Recommender and returns the list of partners currently registered with some statistics. 
- - URL: `{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1/getRegisteredPartners`, 
- - Method: GET, 
- - Input: None, 
- - Output: JSON (see [documentation](Request-and-Response-format-for-call-to-federated-recommender-and-privacy-proxy#get-the-registered-partners-and-their-statistics)).
-
 - **Get recommendations.** This service forwards the query to the Federated Recommender and return the recommendations.  
  - URL: `{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1/recommend`,
  - Method: POST, 
@@ -33,6 +27,21 @@
  - Method: GET, 
  - Input: None, 
  - Output: JSON (see [documentation](https://github.com/EEXCESS/peas#cliques)).
+
+## Partners-related
+
+- **Get registered partners.** This service forwards the request to the Federated Recommender and returns the list of partners currently registered with some statistics. 
+ - URL: `{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1/getRegisteredPartners`, 
+ - Method: GET, 
+ - Input: None, 
+ - Output: JSON (see [documentation](Request-and-Response-format-for-call-to-federated-recommender-and-privacy-proxy#get-the-registered-partners-and-their-statistics)).
+
+- **Get partner favicon.** This service returns the favicon of a given partner. 
+ - URL: `{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1/getPartnerFavIcon`, 
+ - Method: GET, 
+ - Input: None, 
+ - Parameters: `partnerId` (the partners id can be retrieved using the `getRegisteredPartners service`),
+ - Output: An image (`image/png`).
 
 ## Logging
 
