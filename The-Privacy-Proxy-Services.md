@@ -59,7 +59,7 @@ This service is used to log on the Privacy Proxy the interaction with the user. 
  - URL: `{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1/getPreviewImage`, 
  - Method: GET, 
  - Input: None, 
- - Parameters: `type` (can be `other`, `unknown`, `text`, `audio`, `3d`, `image` or `video`),
+ - Parameters: `type` (can be `text`, `audio`, `3d`, `image`, `video`, `other` or `unknown`),
  - Output: An image (`image/png`).
 
 # Implementation
