@@ -28,7 +28,7 @@
  - Input: None, 
  - Output: JSON (see [documentation](https://github.com/EEXCESS/peas#cliques)).
 
-## Partners-related
+## Information about partners
 
 - **Get registered partners.** This service forwards the request to the Federated Recommender and returns the list of partners currently registered with some statistics. 
  - URL: `{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1/getRegisteredPartners`, 
@@ -40,7 +40,14 @@
  - URL: `{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1/getPartnerFavIcon`, 
  - Method: GET, 
  - Input: None, 
- - Parameters: `partnerId` (the partners id can be retrieved using the `getRegisteredPartners service`),
+ - Parameters: `partnerId` (the partners id can be retrieved using the `getRegisteredPartners` service),
+ - Output: An image (`image/png`).
+
+- **Get preview image.** This service returns a default image if the media is not available. 
+ - URL: `{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1/getPreviewImage`, 
+ - Method: GET, 
+ - Input: None, 
+ - Parameters: `type` (can be `other`, `unknown`, `text`, `audio`, `3d`, `image` or `video`),
  - Output: An image (`image/png`).
 
 ## Logging
