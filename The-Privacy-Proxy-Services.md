@@ -43,13 +43,6 @@
  - Parameters: `partnerId` (the partners id can be retrieved using the `getRegisteredPartners` service),
  - Output: An image (`image/png`).
 
-- **Get preview image.** This service returns a default image if the media is not available. 
- - URL: `{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1/getPreviewImage`, 
- - Method: GET, 
- - Input: None, 
- - Parameters: `type` (can be `other`, `unknown`, `text`, `audio`, `3d`, `image` or `video`),
- - Output: An image (`image/png`).
-
 ## Logging
 
 This service is used to log on the Privacy Proxy the interaction with the user. It is accessible through `{server-url}/eexcess-privacy-proxy/api/v1/log/{InteractionType}`. All the details are given [here](logging-on-privacy-proxy). 
@@ -61,6 +54,13 @@ This service is used to log on the Privacy Proxy the interaction with the user. 
  - Method: POST,
  - Input: JSON (format: `{"input":"war", "language":"en"}`),
  - Output: JSON.
+
+- **Get preview image.** This service returns a default image if the media is not available. 
+ - URL: `{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1/getPreviewImage`, 
+ - Method: GET, 
+ - Input: None, 
+ - Parameters: `type` (can be `other`, `unknown`, `text`, `audio`, `3d`, `image` or `video`),
+ - Output: An image (`image/png`).
 
 # Implementation
 
