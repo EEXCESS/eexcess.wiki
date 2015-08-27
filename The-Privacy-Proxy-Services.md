@@ -43,10 +43,6 @@
  - Parameters: `partnerId` (the partners id can be retrieved using the `getRegisteredPartners` service),
  - Output: An image (`image/png`).
 
-## Logging
-
-This service is used to log on the Privacy Proxy the interaction with the user. It is accessible through `{server-url}/eexcess-privacy-proxy/api/v1/log/{InteractionType}`. All the details are given [here](logging-on-privacy-proxy). 
-
 ## Miscellaneous
 
 - **Suggests DBpedia categories.** This service is used to suggest DBpedia categories when the user specifies interests on the profile page. It forwards the query to another REST API (hosted by Passau) that does the job and return suggestions of DBpedia-categories. 
@@ -61,6 +57,10 @@ This service is used to log on the Privacy Proxy the interaction with the user. 
  - Input: None, 
  - Parameters: `type` (can be `text`, `audio`, `3d`, `image`, `video`, `other` or `unknown`),
  - Output: An image (`image/png`).
+
+## Logging
+
+This service is used to log on the Privacy Proxy the interaction with the user. It is accessible through `{server-url}/eexcess-privacy-proxy/api/v1/log/{InteractionType}`. All the details are given [here](logging-on-privacy-proxy). 
 
 # Implementation
 
