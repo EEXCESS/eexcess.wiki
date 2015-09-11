@@ -36,7 +36,11 @@ Given a broad, ORed query of multiple topics does not necessarily imply bad resu
 
 In combination, the aggregation strategy and the coverage of a search engine can yield to very bad examples. Consider a query consisting of *k* topics. No assume that search engine A contains items covering all topics, while search engine B contains items covering  only 1 topic. When the results of both are merged without considering the number of items matched, results of both engines end up in the result list although engine A might contain the more relevant results. Now expand the example towards a set of search engines where every engine is specialized in one of the k topics. The aggregated results will be even more diverse and, given the semantic of the query, rather uncontextualised.
 
-The ranking also plays a cruical role. Consider a boolean search engine searching in all metadata fields of a catalog....TODO - item frequency
+### Heterogenity of rankings 
+
+The ranking also plays a cruical role. Consider a boolean search engine searching in all metadata fields of a catalog. Assume further that result item A contains two terms once, while result item B contains one term multiple time. Giving that such things like document frequency are similar, item B will be returned. This can be problematic yielding to uncontextualised results. 
+
+However, while some partner systems provide different ranking functions than others, the query strategy should also change to yield more specific queries and hence better results. 
 
 
 # Solution Space 
@@ -45,11 +49,52 @@ The goal of the improvement is to generate more specific partner queries from a 
 
 The solution space can be structured into the following parts
 
-1. Source Selection
+1. Source Selection 
 2. Restrictions of fields to be queried
 3. Supporting different kinds of queries
 4. Introduction structural elements to a profile
+5. Explaining the returned results
 
+## Source Selection
+
+Source selected tries to select the source which fits best. However, not all cases could be covered. For example, giving a query on `Liestal` source selection must include the KIM Portal. However, a large fraction of items in the KIM Collection are related to Liestal and so the results returned will be unspecific.
+
+## Restrictions of fields to be queried
+
+This seems to be one of the low hanging fruits. A number of wrong results occure due to what i call "term in context disambiguity". Consider the query 
+
+   Klepht OR Armatoloi OR (Ottoman AND Empire) OR Christian OR Greece OR (Murad AND II) OR Balkans OR (Yannis AND Makriyannis) OR (Macedonia AND (region)) OR Thessaly
+
+Here `Christian` is ambiguous since in the [original text](https://en.wikipedia.org/wiki/Greek_War_of_Independence) it refers to the religion, while in the resulting search on KIM it is interpreted as forename (see an [example result item returned](https://www.kgportal.bl.ch/sammlungen#b13a3b95-402a-1c21-72a9-32927f3e7a12)]. The forename also occurs in the "fotograf" field, i.e. who has taken the picture. Excluding such metadata fields in the search can significantly improve the quality (of course recall will drop, but you can not get both). 
+
+## Supporting different kinds of queries
+
+Kinds of queries are for example searching for persons (a single or a group of persons) only, searching for locations only, searching for images only, searching in a particular time frame (e.g. year).
+
+In particular we should distinguish between **semantically different queries**, e.g. persons, locations, time and **restrictions on result types**, e.g. images, videos, only items with an valid date. If a particular partner is not supporting a particular kind of query, the partner will be ignored. 
+
+Ideally we would have
+- image search (or media search)
+- results with valid date only
+- locations and persons
+- time span (e.g. years should be sufficient).
+
+## Structural Elements
+
+Currently the profile consists of a weighted list of entities, whereas entities are categorized in persons, locations, organisations and general entities. The current structure limites the possible query creation strategies. In order to overcome this, we might need to introduce further elements, for example
+
+- indicating a main topic (resulting in a query like `"Main Topic" AND (Topic_1 OR Topic_2 ...)`)
+- groups of topics
+
+## Explaining the returned results
+
+Overall we will not be able to avoid all `odd` results, because the definition of an `odd` result depends on the user. Hence it is important that a users can understand why certain items have been returned. Some kind of KWIC summary of the result would be interesting. 
+
+To illustrate the importance consider the following query:
+   
+   Klepht OR Armatoloi OR (Ottoman AND Empire) OR Christian OR Greece OR (Murad AND II) OR Balkans OR (Yannis AND Makriyannis) OR (Macedonia AND (region)) OR Thessaly
+
+The query returns 27 results for KIM including a image of [Schloss Wildenstein](https://www.kgportal.bl.ch/sammlungen#4003b715-4f3f-18c8-8ca3-aa908c579c07). It happens because of matching the term "Christian" in the image. 
 
 # Testbed
 
