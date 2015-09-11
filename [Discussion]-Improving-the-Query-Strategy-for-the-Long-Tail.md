@@ -49,11 +49,12 @@ The goal of the improvement is to generate more specific partner queries from a 
 
 The solution space can be structured into the following parts
 
-1. Source Selection 
-2. Restrictions of fields to be queried
-3. Supporting different kinds of queries
-4. Introduction structural elements to a profile
-5. Explaining the returned results
+1. Source Selection (WP 3)
+2. Restrictions of fields to be queried (WP 3)
+3. Supporting different kinds of queries (WP 3 + WP 5)
+4. Introducing additional structural elements to a profile  (WP3 + WP 5)
+5. Explaining the returned results (WP 3)
+6. Capturing the paragraph context better (WP 5)
 
 ## Source Selection
 
@@ -95,6 +96,10 @@ To illustrate the importance consider the following query:
    Klepht OR Armatoloi OR (Ottoman AND Empire) OR Christian OR Greece OR (Murad AND II) OR Balkans OR (Yannis AND Makriyannis) OR (Macedonia AND (region)) OR Thessaly
 
 The query returns 27 results for KIM including a image of [Schloss Wildenstein](https://www.kgportal.bl.ch/sammlungen#4003b715-4f3f-18c8-8ca3-aa908c579c07). It happens because of matching the term "Christian" in the image. 
+
+## Capturing the paragraph context better
+
+Paragraphs are differently structured. This is well known from writing styles and can be seen easily when browsing Wikipedia. For example a paragraph on Demographics focuses on numbers and locations, whereas a paragraph on history is organized according to dates and entities. The structure of a paragraph directly influences the kind of query. Hence we should consider the extraction of different paragraph structures and subsequently invoking different kinds of queries on the structure. 
 
 # Testbed
 
