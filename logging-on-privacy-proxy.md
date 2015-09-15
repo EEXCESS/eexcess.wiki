@@ -646,6 +646,17 @@ In this case, "GDOCS" indicates that the request originated from a Google-Docs-A
 
 # New logging format
 
-The format described in the following will replace the one mentioned above.
+The format described in the following will replace the one mentioned above. The following interactions are currently logged on the Privacy Proxy (all including a timestamp, userID and origin):
+* query/details query sent by the client (+ whole user profile as shown below)
+* response/details response from the federated recommender (+ weighted query keywords, federated response and queryID)
+* open/close a module (+ name and optionally duration)
+* iteration with an item:
+** open/close the item (+ documentBadge, queryID and optionally duration)
+** cite the item (as image, text or hyperlink and queryID)
+** rating (+ documentBadge, rating value and queryID)
+
+
+Two types of logging is done on the Privacy Proxy. Queries and responses are logged in an implicit way (i.e., the privacy proxy logs all queries and answer that it forwards). All other information are logged by calling specific APIs offered by the Privacy Proxy.
+
 
 # 
