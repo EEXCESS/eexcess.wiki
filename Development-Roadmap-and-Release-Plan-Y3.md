@@ -146,7 +146,7 @@ This page gives an overview over the different milestones and planned releases f
 
 ## WP 3
 - ~~Beta Deployment of the Federated Recommender (KC)~~
-- Development version of narrative paths web plugin (MEN)
+- ~~Development version of narrative paths web plugin (MEN)~~
 - ~~Source selection on Word-Net (KC)~~
 - First limited evaluation of the result re-ranking and blocking approach (KC)
 - Finish Block Diversity (KC)
@@ -173,7 +173,7 @@ This page gives an overview over the different milestones and planned releases f
 - Test prototype for content creation [JIRA-296] (https://digital-jira.joanneum.at/browse/EEX-296)
 ## WP 3
 - Final Deployment of Federated Recommender (KC/JRDIG)
-- Deployment of narrative paths demonstrator at labs.mendeley.com (MEN)
+- Deployment of narrative paths demonstrator at dslabs.mendeley.com (MEN)
 
 ## WP4
 - BugFixes
