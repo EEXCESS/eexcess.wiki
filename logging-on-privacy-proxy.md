@@ -642,3 +642,10 @@ curl -v -H "Accept: application/json" -H "Content-Type: application/json" -d \
 http://<host>:<port><path><logging endpoint>
 ```
 In this case, "GDOCS" indicates that the request originated from a Google-Docs-Addon.
+
+
+# New logging format
+
+The format described in the following will replace the one mentioned above.
+
+# 
