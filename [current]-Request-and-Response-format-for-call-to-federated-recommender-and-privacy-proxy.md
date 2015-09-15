@@ -837,7 +837,8 @@ There are two formats to query the privacy proxy: QF1 and QF2. The only differen
    ...
    "origin": {
       "clientType": "EEXCESS - Google Chrome Extension", 
-      "clientVersion": "2.0"
+      "clientVersion": "2.0", 
+      "module": "SearchResultList"
    },
    "loggingLevel": 0, 
    "contextKeywords":[
@@ -853,7 +854,8 @@ QF2 allows defining obfuscated queries by considering bags of keywords:
    ...
    "origin": {
       "clientType": "EEXCESS - Google Chrome Extension", 
-      "clientVersion": "2.0"
+      "clientVersion": "2.0", 
+      "module": "SearchResultList"
    },
    "loggingLevel": 0, 
    "contextKeywords":[
@@ -897,7 +899,8 @@ These formats are similar to those defined in the Federated Recommender section,
    ...
    "origin": {
       "clientType": "EEXCESS - Google Chrome Extension", 
-      "clientVersion": "2.0"
+      "clientVersion": "2.0", 
+      "module": "SearchResultList"
    },
    "loggingLevel": 0, 
    ...
