@@ -835,6 +835,11 @@ There are two formats to query the privacy proxy: QF1 and QF2. The only differen
 ```javascript
 {
    ...
+   "origin": {
+      "clientType": "EEXCESS - Google Chrome Extension", 
+      "clientVersion": "2.0"
+   },
+   "loggingLevel": 0, 
    "contextKeywords":[
       {"text":"women", "weight":0.5}, 
       {"text":"labour","weight":0.5}
@@ -846,6 +851,11 @@ QF2 allows defining obfuscated queries by considering bags of keywords:
 ```javascript
 {
    ...
+   "origin": {
+      "clientType": "EEXCESS - Google Chrome Extension", 
+      "clientVersion": "2.0"
+   },
+   "loggingLevel": 0, 
    "contextKeywords":[
       [{"text":"women", "weight":0.5}, {"text":"labour","weight":0.5}],
       [{"text":"paris", "weight":0.5}, {"text":"history","weight":0.5}],
