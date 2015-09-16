@@ -938,4 +938,7 @@ For both cases (request and response), the log entry has this current format whe
 
 ## Library
 
-To make easier to use, a javascript library was developed.
+To make easier to use, a javascript library was developed. This library is accessible in "c4" (LOGconnector.js file).
+
+
+
