@@ -673,7 +673,6 @@ APIs are provided by the Privacy Proxy to logged user activity on the client sid
 
 ### Log entry
 
-Endpoints started by _/log/module_ are logged as the following:
 ```
 {
 	"interactionType": "query",
@@ -685,24 +684,7 @@ Endpoints started by _/log/module_ are logged as the following:
 		"clientVersion": "2beta", 
 		"module": "facetScape"
 	}, 
-	"content": { … },
-}
-```
-
-Endpoints started by _/log/item_ are logged as the following:
-```
-{
-	"interactionType": "query",
-	"timestamp": 1234567890, 
-	"IP": "132.231.111.197",
-	"origin": {
-		"userID": E993A29B-A063-426D-896E-131F85193EB7, 
-		"clientType": "EEXCESS - Google Chrome Extension", 
-		"clientVersion": "2beta", 
-		"module": "facetScape"
-	}, 
-	"content": { … },
-	"queryID": "112232"
+	"content": { … }
 }
 ```
 
@@ -721,7 +703,7 @@ Input:
 	}, 
 	"content": {
 		"name": "facetScape"
-	}, 
+	}
 }
 ```
 
@@ -736,7 +718,7 @@ Input:
 		"clientVersion": "2beta", 
 		"module": "dashboard"
 	}, 
-	"content": {...}, 
+	"content": {...}
 }
 ```
 
@@ -755,10 +737,12 @@ Input:
 	}, 
 	"content": {
 		"name": "facetScape",
-		"duration": "44" /* optional */
-	}, 
+		"duration": 44 /* optional */
+	}
 }
 ```
+
+The attribute _duration_ is a non-negative integer value expressed in milliseconds.
 
 ### /log/itemOpened
 
@@ -778,7 +762,7 @@ Input:
 			"uri": "http://service.wissens-server.com/wissensserver/view.html?a=t&r=CURRENT&i=sl23394330&s=BEP&v=eexcess&w=EEXCESS",
 			"provider": "Wissenmedia"
 		}
-	}, 
+	}
 }
 ```
 
@@ -800,10 +784,13 @@ Input:
 			"uri": "http://service.wissens-server.com/wissensserver/view.html?a=t&r=CURRENT&i=sl23394330&s=BEP&v=eexcess&w=EEXCESS",
 			"provider": "Wissenmedia"
 		},
-		"duration": "44" /* optional */
-	}, 
+		"duration": 44 /* optional */
+	}
 }
 ```
+
+The attribute _duration_ is a non-negative integer value expressed in milliseconds.
+
 
 ### /log/itemCitedAsImage
 
@@ -906,7 +893,7 @@ Responses received from the Federated Recommender are logged on the Privacy Prox
 
 ### Log entry
 
-For both cases (request or response), the log entry has this current format where content value is either the request or the response.
+For both cases (request or response), the log entry has this current format where _content_ value is either the request or the response together with the _queryID_.
 
 ```
 {
@@ -919,7 +906,9 @@ For both cases (request or response), the log entry has this current format wher
 		"clientVersion": "2beta", 
 		"module": "facetScape"
 	}, 
-	"content": { … },
-	"queryID": "112232"
+	"content": {
+		...,
+		"queryID": "112232"
+	}
 }
 ```
