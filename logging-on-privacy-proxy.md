@@ -756,7 +756,7 @@ Input:
 		"module": "dashboard"
 	}, 
 	"content": {
-		"queryID": 112354
+		"queryID": 112354,
 		"documentBadge":{
 			"id": "sl23394330",
 			"uri": "http://service.wissens-server.com/wissensserver/view.html?a=t&r=CURRENT&i=sl23394330&s=BEP&v=eexcess&w=EEXCESS",
@@ -778,7 +778,7 @@ Input:
 		"module": "dashboard"
 	}, 
 	"content": {
-		"queryID": 112354
+		"queryID": 112354,
 		"documentBadge":{
 			"id": "sl23394330",
 			"uri": "http://service.wissens-server.com/wissensserver/view.html?a=t&r=CURRENT&i=sl23394330&s=BEP&v=eexcess&w=EEXCESS",
@@ -804,13 +804,13 @@ Input:
 		"module": "dashboard"
 	}, 
 	"content": {
-		"queryID": 112354
+		"queryID": 112354,
 		"documentBadge":{
 			"id": "sl23394330",
 			"uri": "http://service.wissens-server.com/wissensserver/view.html?a=t&r=CURRENT&i=sl23394330&s=BEP&v=eexcess&w=EEXCESS",
 			"provider": "Wissenmedia"
 		}
-	}, 
+	}
 }
 ```
 
@@ -826,13 +826,13 @@ Input:
 		"module": "dashboard"
 	}, 
 	"content": {
-		"queryID": 112354
+		"queryID": 112354,
 		"documentBadge":{
 			"id": "sl23394330",
 			"uri": "http://service.wissens-server.com/wissensserver/view.html?a=t&r=CURRENT&i=sl23394330&s=BEP&v=eexcess&w=EEXCESS",
 			"provider": "Wissenmedia"
 		}
-	}, 
+	}
 }
 ```
 
@@ -848,13 +848,13 @@ Input:
 		"module": "dashboard"
 	}, 
 	"content": {
-		"queryID": 112354
+		"queryID": 112354,
 		"documentBadge":{
 			"id": "sl23394330",
 			"uri": "http://service.wissens-server.com/wissensserver/view.html?a=t&r=CURRENT&i=sl23394330&s=BEP&v=eexcess&w=EEXCESS",
 			"provider": "Wissenmedia"
 		}
-	}, 
+	}
 }
 ```
 
@@ -870,13 +870,22 @@ Input:
 		"module": "dashboard"
 	}, 
 	"content": {
-		"queryID": 112354
-		"documentBadge":{
+		"queryID": 112354,
+		"documentBadge": {
 			"id": "sl23394330",
 			"uri": "http://service.wissens-server.com/wissensserver/view.html?a=t&r=CURRENT&i=sl23394330&s=BEP&v=eexcess&w=EEXCESS",
 			"provider": "Wissenmedia"
+		},
+		"annotation": {
+			"@context" : "http://www.w3.org/ns/oa-context-20130208.json",
+			"@type" : "oa:Annotation",
+			"hasBody" : {
+				"http://purl.org/stuff/rev#rating" : 2,
+				"http://purl.org/stuff/rev#minRating" : 1,
+				"http://purl.org/stuff/rev#maxRating" : 2
+            		}
 		}
-	}, 
+	}
 }
 ```
 
