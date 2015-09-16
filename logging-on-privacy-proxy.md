@@ -651,12 +651,36 @@ The format described in the following will replace the one mentioned above. The 
 * response/details response from the federated recommender (+ weighted query keywords, federated response and queryID)
 * open/close a module (+ name and optionally duration)
 * iteration with an item:
-** open/close the item (+ documentBadge, queryID and optionally duration)
-** cite the item (as image, text or hyperlink and queryID)
-** rating (+ documentBadge, rating value and queryID)
+    - open/close the item (+ documentBadge, queryID and optionally duration)
+    - cite the item (as image, text or hyperlink and queryID)
+    - rating (+ documentBadge, rating value and queryID)
 
 
 Two types of logging is done on the Privacy Proxy. Queries and responses are logged in an implicit way (i.e., the privacy proxy logs all queries and answer that it forwards). All other information are logged by calling specific APIs offered by the Privacy Proxy.
 
+## Query sent by users
 
-# 
+Messages received by the Privacy Proxy from the client is logged as it is (no attributes are removed or filtered). Besides, for each request, a queryID is generated and added to the message with the timestamp. A request contains the query along with the user profile. A detailed format of this message is available [here](https://github.com/EEXCESS/eexcess/wiki/Request-and-Response-format-for-call-to-federated-recommender-and-privacy-proxy#request-formats). However, some attributes might be empty as, on the client side, users can decide their privacy policy.
+
+### Request log entry
+
+```
+{
+	"interactionType": "query",
+	"timestamp": 1234567890, 
+	"origin": {
+		"userID": E993A29B-A063-426D-896E-131F85193EB7, 
+		"clientType": “EEXCESS - Google Chrome Extension”, 
+		"clientVersion": “2beta”, 
+		“module”: “facetScape”
+	}, 
+
+	“content”: { … }
+}
+```
+
+
+
+## Response returned by the federated recommender
+
+Responses received from the Federated recommender as 
