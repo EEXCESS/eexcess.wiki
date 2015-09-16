@@ -681,11 +681,11 @@ Endpoints started by _module_ are logged as the following:
 	"IP": "132.231.111.197",
 	"origin": {
 		"userID": E993A29B-A063-426D-896E-131F85193EB7, 
-		"clientType": “EEXCESS - Google Chrome Extension”, 
-		"clientVersion": “2beta”, 
-		“module”: “facetScape”
+		"clientType": "EEXCESS - Google Chrome Extension", 
+		"clientVersion": "2beta", 
+		"module": "facetScape"
 	}, 
-	“content”: { … }
+	"content": { … },
 }
 ```
 
@@ -697,14 +697,18 @@ Endpoints started by _item_ are logged as the following:
 	"IP": "132.231.111.197",
 	"origin": {
 		"userID": E993A29B-A063-426D-896E-131F85193EB7, 
-		"clientType": “EEXCESS - Google Chrome Extension”, 
-		"clientVersion": “2beta”, 
-		“module”: “facetScape”
+		"clientType": "EEXCESS - Google Chrome Extension", 
+		"clientVersion": "2beta", 
+		"module": "facetScape"
 	}, 
-	“content”: { … },
+	"content": { … },
 	"queryID": "112232"
 }
 ```
+
+The attribute _content_ is different for each endpoint. An example for each endpoint is given bellow.
+
+
 
 ## Implicit logging
 
@@ -728,14 +732,13 @@ For both cases (request or response), the log entry has this current format wher
 	"IP": "132.231.111.197",
 	"origin": {
 		"userID": E993A29B-A063-426D-896E-131F85193EB7, 
-		"clientType": “EEXCESS - Google Chrome Extension”, 
-		"clientVersion": “2beta”, 
-		“module”: “facetScape”
+		"clientType": "EEXCESS - Google Chrome Extension", 
+		"clientVersion": "2beta", 
+		"module": "facetScape"
 	}, 
-	“content”: { … },
+	"content": { … },
 	"queryID": "112232"
 }
 ```
-
 
 
