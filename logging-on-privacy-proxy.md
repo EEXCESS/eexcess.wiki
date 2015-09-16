@@ -688,6 +688,7 @@ APIs are provided by the Privacy Proxy to logged user activity on the client sid
 }
 ```
 
+The attribute _interactionType_ takes 9 different values: _moduleOpened_, _moduleStatisticsCollected_, _moduleClosed_, _itemOpened_, _itemClosed_, _itemCitedAsImage_, _itemCitedAsText_, _itemCitedAsHyperlink_, _itemRated_.
 The attribute _content_ is different for each endpoint and defined in the input messages. Examples are given bellow.
 
 ### /log/moduleOpened
@@ -893,16 +894,15 @@ Input:
 
 ### Queries sent by users
 
-Messages received by the Privacy Proxy from the client is logged as it is (no attributes are removed or filtered). Besides, for each request, a queryID is generated and added to the message with the timestamp. A request contains the query along with the user profile. A detailed format of this message is available [here](https://github.com/EEXCESS/eexcess/wiki/Request-and-Response-format-for-call-to-federated-recommender-and-privacy-proxy#request-formats). However, some attributes might be empty as, on the client side, users can decide their privacy policy.
+Messages received by the Privacy Proxy from the client are logged as they are (no attributes are removed or filtered). Besides, for each request, a queryID is generated and added to the message with the timestamp. A request contains the query along with the user profile. A detailed format of this message is available [here](https://github.com/EEXCESS/eexcess/wiki/Request-and-Response-format-for-call-to-federated-recommender-and-privacy-proxy#request-formats). However, some attributes might be empty as, on the client side, users can decide their privacy policy.
 
 ### Responses returned by the federated recommender
 
 Responses received from the Federated Recommender are logged on the Privacy Proxy. A timestamp and the queryID previously generated are added to the response. A detailed format of the response is available [here](https://github.com/EEXCESS/eexcess/wiki/Request-and-Response-format-for-call-to-federated-recommender-and-privacy-proxy#query-response-format).
 
-
 ### Log entry
 
-For both cases (request or response), the log entry has this current format where _content_ value is either the request or the response together with the _queryID_.
+For both cases (request and response), the log entry has this current format where _content_ value is _queryID_ together with either the request or the response.
 
 ```
 {
