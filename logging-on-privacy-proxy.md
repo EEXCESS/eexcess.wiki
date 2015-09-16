@@ -661,19 +661,19 @@ Two types of logging is done on the Privacy Proxy. Queries and responses are log
 ## Explicit logging
 
 APIs are provided by the Privacy Proxy to logged user activity on the client side. Developers need to user these specific logging endpoints.
-* **moduleOpened** module opened by the user
-* **moduleStatisticsCollected** logs collected by a module
-* **moduleClosed** module closed by the user
-* **itemOpened** items opened by the user
-* **itemClosed** items closed by the user
-* **itemCitedAsImage** items are cited in a document as an image
-* **itemCitedAsText** items are cited in a document as an text
-* **itemCitedAsHyperlink** items are cited in a document as an hyperlink
-* **itemRated** rating of an item
+* **/log/moduleOpened** module opened by the user
+* **/log/moduleStatisticsCollected** logs collected by a module
+* **/log/moduleClosed** module closed by the user
+* **/log/itemOpened** items opened by the user
+* **/log/itemClosed** items closed by the user
+* **/log/itemCitedAsImage** items are cited in a document as an image
+* **/log/itemCitedAsText** items are cited in a document as an text
+* **/log/itemCitedAsHyperlink** items are cited in a document as an hyperlink
+* **/log/itemRated** rating of an item
 
 ### Log entry
 
-Endpoints started by _module_ are logged as the following:
+Endpoints started by _/log/module_ are logged as the following:
 ```
 {
 	"interactionType": "query",
@@ -689,7 +689,7 @@ Endpoints started by _module_ are logged as the following:
 }
 ```
 
-Endpoints started by _item_ are logged as the following:
+Endpoints started by _/log/item_ are logged as the following:
 ```
 {
 	"interactionType": "query",
@@ -706,9 +706,71 @@ Endpoints started by _item_ are logged as the following:
 }
 ```
 
-The attribute _content_ is different for each endpoint. An example for each endpoint is given bellow.
+The attribute _content_ is different for each endpoint and defined in the input messages. Examples are given bellow.
 
+### /log/moduleOpened
 
+Input:
+```
+{
+	"origin": {
+		"userID": "E993A29B-A063-426D-896E-131F85193EB7", 
+		"clientType": “EEXCESS - Google Chrome Extension", 
+		"clientVersion": "2beta", 
+		"module": "dashboard"
+	}, 
+	"content": {
+		"name": "facetScape"
+	}, 
+}
+```
+
+### /log/moduleStatisticsCollected
+
+Input:
+```
+{
+	"origin": {
+		"userID": "E993A29B-A063-426D-896E-131F85193EB7", 
+		"clientType": “EEXCESS - Google Chrome Extension", 
+		"clientVersion": "2beta", 
+		"module": "dashboard"
+	}, 
+	"content": {...}, 
+}
+```
+
+The attribute _content_ has no specific structure. Consequently, developers can format logs as they want.
+
+### /log/moduleClosed
+
+Input:
+```
+{
+	"origin": {
+		"userID": "E993A29B-A063-426D-896E-131F85193EB7", 
+		"clientType": “EEXCESS - Google Chrome Extension", 
+		"clientVersion": "2beta", 
+		"module": "dashboard"
+	}, 
+	"content": {
+		"name": "facetScape",
+		"duration": "44" /* optional */
+	}, 
+}
+```
+
+### /log/itemOpened
+
+### /log/itemClosed
+
+### /log/itemCitedAsImage
+
+### /log/itemCitedAsText
+
+### /log/itemCitedAsHyperlink
+
+### /log/itemRated
 
 ## Implicit logging
 
@@ -740,5 +802,4 @@ For both cases (request or response), the log entry has this current format wher
 	"queryID": "112232"
 }
 ```
-
 
