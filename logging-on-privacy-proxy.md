@@ -658,29 +658,38 @@ The format described in the following will replace the one mentioned above. The 
 
 Two types of logging is done on the Privacy Proxy. Queries and responses are logged in an implicit way (i.e., the privacy proxy logs all queries and answer that it forwards). All other information are logged by calling specific APIs offered by the Privacy Proxy.
 
-## Query sent by users
+## Implicit logging
+
+### Query sent by users
 
 Messages received by the Privacy Proxy from the client is logged as it is (no attributes are removed or filtered). Besides, for each request, a queryID is generated and added to the message with the timestamp. A request contains the query along with the user profile. A detailed format of this message is available [here](https://github.com/EEXCESS/eexcess/wiki/Request-and-Response-format-for-call-to-federated-recommender-and-privacy-proxy#request-formats). However, some attributes might be empty as, on the client side, users can decide their privacy policy.
 
-### Request log entry
+### Response returned by the federated recommender
+
+Responses received from the Federated Recommender are logged on the Privacy Proxy. A timestamp and the queryID previously generated are added to the response. A detailed format of the response is available [here](https://github.com/EEXCESS/eexcess/wiki/Request-and-Response-format-for-call-to-federated-recommender-and-privacy-proxy#query-response-format).
+
+
+### Log entry
+
+For both cases (request or response), the log entry has this current format where content value is either the request or the response.
 
 ```
 {
 	"interactionType": "query",
 	"timestamp": 1234567890, 
+	"IP": "132.231.111.197",
+	"queryID": "112232",
 	"origin": {
 		"userID": E993A29B-A063-426D-896E-131F85193EB7, 
 		"clientType": “EEXCESS - Google Chrome Extension”, 
 		"clientVersion": “2beta”, 
 		“module”: “facetScape”
 	}, 
-
 	“content”: { … }
 }
 ```
 
 
 
-## Response returned by the federated recommender
 
-Responses received from the Federated recommender as 
+
