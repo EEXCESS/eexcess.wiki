@@ -762,15 +762,136 @@ Input:
 
 ### /log/itemOpened
 
+Input:
+```
+{
+	"origin": {
+		"userID": "E993A29B-A063-426D-896E-131F85193EB7", 
+		"clientType": “EEXCESS - Google Chrome Extension", 
+		"clientVersion": "2beta", 
+		"module": "dashboard"
+	}, 
+	"content": {
+		"queryID": 112354
+		"documentBadge":{
+			"id": "sl23394330",
+			"uri": "http://service.wissens-server.com/wissensserver/view.html?a=t&r=CURRENT&i=sl23394330&s=BEP&v=eexcess&w=EEXCESS",
+			"provider": "Wissenmedia"
+		}
+	}, 
+}
+```
+
 ### /log/itemClosed
+
+Input:
+```
+{
+	"origin": {
+		"userID": "E993A29B-A063-426D-896E-131F85193EB7", 
+		"clientType": “EEXCESS - Google Chrome Extension", 
+		"clientVersion": "2beta", 
+		"module": "dashboard"
+	}, 
+	"content": {
+		"queryID": 112354
+		"documentBadge":{
+			"id": "sl23394330",
+			"uri": "http://service.wissens-server.com/wissensserver/view.html?a=t&r=CURRENT&i=sl23394330&s=BEP&v=eexcess&w=EEXCESS",
+			"provider": "Wissenmedia"
+		},
+		"duration": "44" /* optional */
+	}, 
+}
+```
 
 ### /log/itemCitedAsImage
 
+Input:
+```
+{
+	"origin": {
+		"userID": "E993A29B-A063-426D-896E-131F85193EB7", 
+		"clientType": “EEXCESS - Google Chrome Extension", 
+		"clientVersion": "2beta", 
+		"module": "dashboard"
+	}, 
+	"content": {
+		"queryID": 112354
+		"documentBadge":{
+			"id": "sl23394330",
+			"uri": "http://service.wissens-server.com/wissensserver/view.html?a=t&r=CURRENT&i=sl23394330&s=BEP&v=eexcess&w=EEXCESS",
+			"provider": "Wissenmedia"
+		}
+	}, 
+}
+```
+
 ### /log/itemCitedAsText
+
+Input:
+```
+{
+	"origin": {
+		"userID": "E993A29B-A063-426D-896E-131F85193EB7", 
+		"clientType": “EEXCESS - Google Chrome Extension", 
+		"clientVersion": "2beta", 
+		"module": "dashboard"
+	}, 
+	"content": {
+		"queryID": 112354
+		"documentBadge":{
+			"id": "sl23394330",
+			"uri": "http://service.wissens-server.com/wissensserver/view.html?a=t&r=CURRENT&i=sl23394330&s=BEP&v=eexcess&w=EEXCESS",
+			"provider": "Wissenmedia"
+		}
+	}, 
+}
+```
 
 ### /log/itemCitedAsHyperlink
 
+Input:
+```
+{
+	"origin": {
+		"userID": "E993A29B-A063-426D-896E-131F85193EB7", 
+		"clientType": “EEXCESS - Google Chrome Extension", 
+		"clientVersion": "2beta", 
+		"module": "dashboard"
+	}, 
+	"content": {
+		"queryID": 112354
+		"documentBadge":{
+			"id": "sl23394330",
+			"uri": "http://service.wissens-server.com/wissensserver/view.html?a=t&r=CURRENT&i=sl23394330&s=BEP&v=eexcess&w=EEXCESS",
+			"provider": "Wissenmedia"
+		}
+	}, 
+}
+```
+
 ### /log/itemRated
+
+Input:
+```
+{
+	"origin": {
+		"userID": "E993A29B-A063-426D-896E-131F85193EB7", 
+		"clientType": “EEXCESS - Google Chrome Extension", 
+		"clientVersion": "2beta", 
+		"module": "dashboard"
+	}, 
+	"content": {
+		"queryID": 112354
+		"documentBadge":{
+			"id": "sl23394330",
+			"uri": "http://service.wissens-server.com/wissensserver/view.html?a=t&r=CURRENT&i=sl23394330&s=BEP&v=eexcess&w=EEXCESS",
+			"provider": "Wissenmedia"
+		}
+	}, 
+}
+```
 
 ## Implicit logging
 
@@ -802,4 +923,3 @@ For both cases (request or response), the log entry has this current format wher
 	"queryID": "112232"
 }
 ```
-
