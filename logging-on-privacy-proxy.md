@@ -673,6 +673,8 @@ APIs are provided by the Privacy Proxy to logged user activity on the client sid
 
 ### Log entry
 
+All APIs log data following this format: 
+
 ```
 {
 	"interactionType": "query",
@@ -688,8 +690,11 @@ APIs are provided by the Privacy Proxy to logged user activity on the client sid
 }
 ```
 
-The attribute _interactionType_ takes 9 different values: _moduleOpened_, _moduleStatisticsCollected_, _moduleClosed_, _itemOpened_, _itemClosed_, _itemCitedAsImage_, _itemCitedAsText_, _itemCitedAsHyperlink_, _itemRated_.
-The attribute _content_ is different for each endpoint and defined in the input messages. Examples are given bellow.
+The attribute _interactionType_ is the name of the endpoint and thus, 9 values are available _moduleOpened_, _moduleStatisticsCollected_, _moduleClosed_, _itemOpened_, _itemClosed_, _itemCitedAsImage_, _itemCitedAsText_, _itemCitedAsHyperlink_ and _itemRated_.
+The attribute _timestamp_ corresponds to the time when logs are written on the Privacy Proxy.
+The attribute _IP_ is the IP address of the Client.
+The attribute _origin_ is sent by users in input messages.
+The attribute _content_ is different for each endpoint and defined by input messages. Examples are given bellow.
 
 ### /log/moduleOpened
 
@@ -921,3 +926,7 @@ For both cases (request and response), the log entry has this current format whe
 	}
 }
 ```
+
+## Library
+
+To make easier to use, a javascript library was developed.
