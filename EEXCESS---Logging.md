@@ -62,8 +62,8 @@ To generate a globally unique ID for a user, compute a hash of (`clientType` + `
 "loggingLevel": 0
 ```
 
-Client-developers *need to* provide a static `origin`-object for each module they use and include this object in all queries and logging-calls.
-Client-developers *need to* keep track of the `queryID` returned in the response to each query. It must be included in all detailed-queries and logging-calls.
+Client-developers *need to* provide a static `origin`-object for each module they use and include this object in all queries and logging-calls.  
+Client-developers *need to* keep track of the `queryID` returned in the response to each query. It must be included in all detailed-queries and logging-calls.  
 Client-developers *can* include `loggingLevel` in the query format to suppress implicit logging of queries.
 
 
