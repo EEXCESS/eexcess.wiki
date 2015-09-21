@@ -10,25 +10,16 @@ The format described in the following will replace the old logging format mentio
     - cite an item (as image, text or hyperlink and queryID)
     - rate an item (+ documentBadge, rating value and queryID)
 
-Two types of logging are performed on the Privacy Proxy.
- 
-1. [Queries](https://github.com/EEXCESS/eexcess/wiki/%5B21.09.2015%5D-Request-and-Response-format#pp-query-format) and [responses](https://github.com/EEXCESS/eexcess/wiki/%5B21.09.2015%5D-Request-and-Response-format#pp-response-format) are logged _implicitly_. This means, the Privacy Proxy logs all queries and responses that it forwards. This also applies to [details-queries](https://github.com/EEXCESS/eexcess/wiki/%5B21.09.2015%5D-Request-and-Response-format#pp-details-query-format) and [details-responses](https://github.com/EEXCESS/eexcess/wiki/%5B21.09.2015%5D-Request-and-Response-format#pp-details-response-format).  
-2. All other information is logged by _explicitly_ calling methods of the logging-API provided by the Privacy Proxy. The API is accessible at  
-`http://{SERVER}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1`  
-and it accepts parameters as `application/json`. There are the following endpoints available:
-    - **/log/moduleOpened** module opened by the user
-    - **/log/moduleStatisticsCollected** logs collected by a module
-    - **/log/moduleClosed** module closed by the user
-    - **/log/itemOpened** items opened by the user
-    - **/log/itemClosed** items closed by the user
-    - **/log/itemCitedAsImage** items are cited in a document as an image
-    - **/log/itemCitedAsText** items are cited in a document as an text
-    - **/log/itemCitedAsHyperlink** items are cited in a document as an hyperlink
-    - **/log/itemRated** rating of an item
-
 Notes:
 - A **module** refers to any self-contained component on the client, which allows user interactions. For example: _SearchResultList_, _Dashboard_, _Facetscape_, etc.
 - An **item** refers to any resource delivered by the EEXCESS-framework
+
+Two types of logging are performed on the Privacy Proxy.
+ 
+1. [Queries](https://github.com/EEXCESS/eexcess/wiki/%5B21.09.2015%5D-Request-and-Response-format#pp-query-format) and [responses](https://github.com/EEXCESS/eexcess/wiki/%5B21.09.2015%5D-Request-and-Response-format#pp-response-format) are logged _implicitly_. This means, the Privacy Proxy logs all queries and responses that it forwards. This also applies to [details-queries](https://github.com/EEXCESS/eexcess/wiki/%5B21.09.2015%5D-Request-and-Response-format#pp-details-query-format) and [details-responses](https://github.com/EEXCESS/eexcess/wiki/%5B21.09.2015%5D-Request-and-Response-format#pp-details-response-format).  
+    - [Implicit Logging](#implicit-logging) 
+2. Any other information is logged by _explicitly_ calling methods of the logging-API provided by the Privacy Proxy.  
+    - [Explicit Logging](#explicit-logging)
 
 ## Important attributes
 
@@ -68,6 +59,8 @@ Client-developers *need to* provide a static `origin`-object for each module the
 Client-developers *need to* keep track of the `queryID` returned in the response to each query. It must be included in all detailed-queries and logging-calls.  
 Client-developers *can* include `loggingLevel` in the query format to suppress implicit logging of queries.
 
+# Implicit Logging
+
 ## Query Format
 
 See the full documentation of the [Privacy Proxy Query Format](https://github.com/EEXCESS/eexcess/wiki/%5B21.09.2015%5D-Request-and-Response-format#pp-query-format).
@@ -75,6 +68,124 @@ See the full documentation of the [Privacy Proxy Query Format](https://github.co
 ## Response Format
 
 See the full documentation of the [Privacy Proxy Response Format](https://github.com/EEXCESS/eexcess/wiki/%5B21.09.2015%5D-Request-and-Response-format#pp-response-format)
+
+# Explicit Logging
+
+The API is accessible at 
+ 
+`http://{SERVER}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1`  
+
+and it accepts parameters as `application/json`. The input format to the various API-endpoints looks like this:
+```javascript
+{
+    /* Mandatory for all logs */
+    "origin": {
+       "clientType": "EEXCESS - Google Chrome Extension",
+       "clientVersion": "2.0",
+       "module": "Facetscape",
+       "userID": "E993A29B-A063-426D-896E-131F85193EB7"
+    },
+    /* The data to log is wrapped inside the ´content´ attribute */
+    "content": {
+       ...
+    },
+    /* Optional for some logs */
+    "queryID": "A33B29B-BC67-426B-786D-322F85182DA6"
+}
+```
+The expected format within the `content` attribute and the presence of the `queryID` depend on the type of interaction to log.
+
+
+## Endpoints
+
+There are the following endpoints available:
+* **/log/moduleOpened** module opened by the user  
+Method: POST  
+Input: `origin`, `content.name`
+* **/log/moduleClosed** module closed by the user  
+Method: POST  
+Input: `origin`, `content.name`
+* **/log/moduleStatisticsCollected** logs collected by a module. A module can collect usage statistics on its own responsibility and use this endpoint to log the data.  
+Method: POST  
+Input: `origin`, `content.<various>`
+
+* **/log/itemOpened** item opened by the user  
+Method: POST  
+Input: `origin`, `queryID`, `content.documentBadge`
+* **/log/itemClosed** item closed by the user  
+Method: POST  
+Input: `origin`, `queryID`, `content.documentBadge`
+* **/log/itemCitedAsImage** item cited in a document as an image  
+Method: POST  
+Input: `origin`, `queryID`, `content.documentBadge`
+* **/log/itemCitedAsText** items are cited in a document as an text  
+Method: POST  
+Input: `origin`, `queryID`, `content.documentBadge`
+* **/log/itemCitedAsHyperlink** items are cited in a document as an hyperlink  
+Method: POST  
+Input: `origin`, `queryID`, `content.documentBadge`
+* **/log/itemRated** rating of an item  
+Method: POST  
+Input: `origin`, `queryID`, `content.documentBadge`, `content.rating`
+
+As a client-developer you should not call these endpoints directly but use the [client-logging API](#client-api) instead.
+
+## Formats
+
+`content.name`
+```javascript
+{
+   ...,
+   "content": {
+       "name": "SearchResultList"
+   }
+}
+```
+
+`content.documentBadge`
+```javascript
+{
+   ...,
+   "content": {
+       "documentBadge": {
+            /*Document identifier*/
+            /*Datatype: String*/
+            "id":"sl23394330",
+            /*Uri of the document*/
+            /*Datatype: String*/
+            "uri":"http://service.wissens-server.com/wissensserver/view.html?a=t&r=CURRENT&i=sl23394330&s=BEP&v=eexcess&w=EEXCESS",
+            /*Source which produced the result./
+            /*Datatype: String*/
+            "provider":"Wissenmedia"
+      }
+   },
+   ...
+}
+```
+
+`content.rating`
+```javascript
+{
+   ...,
+   "content": {
+       "rating": {
+            "@context" : "http://www.w3.org/ns/oa-context-20130208.json",
+            "@type" : "oa:Annotation",
+            "hasTarget" : {
+                "@id" : "http://europeana.eu/resolve/record/2022350/542DF28412FF874428B9FAB96756B2AE88B3A680"
+            },
+            "hasBody" : {
+                "http://purl.org/stuff/rev#rating" : 2,
+                "http://purl.org/stuff/rev#minRating" : 1,
+                "http://purl.org/stuff/rev#maxRating" : 2
+            }
+       },
+       ...
+   },
+   ...
+}
+```
+
 
 # Client-API
 
