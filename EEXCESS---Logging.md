@@ -12,8 +12,10 @@ The format described in the following will replace the old logging format mentio
 
 Two types of logging are performed on the Privacy Proxy.
  
-1. Queries and responses are logged _implicitly_. This means, the Privacy Proxy logs all queries and responses that it forwards. This also applies to details-queries and details-responses.  
-2. All other information is logged by _explicitly_ calling methods of the logging-API provided by the Privacy Proxy. These endpoints are:
+1. [Queries](https://github.com/EEXCESS/eexcess/wiki/%5B21.09.2015%5D-Request-and-Response-format#pp-query-format) and [responses](https://github.com/EEXCESS/eexcess/wiki/%5B21.09.2015%5D-Request-and-Response-format#pp-response-format) are logged _implicitly_. This means, the Privacy Proxy logs all queries and responses that it forwards. This also applies to [details-queries](https://github.com/EEXCESS/eexcess/wiki/%5B21.09.2015%5D-Request-and-Response-format#pp-details-query-format) and [details-responses](https://github.com/EEXCESS/eexcess/wiki/%5B21.09.2015%5D-Request-and-Response-format#pp-details-response-format).  
+2. All other information is logged by _explicitly_ calling methods of the logging-API provided by the Privacy Proxy. The API is accessible at  
+`http://{SERVER}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1`  
+and it accepts parameters as `application/json`. There are the following endpoints available:
     - **/log/moduleOpened** module opened by the user
     - **/log/moduleStatisticsCollected** logs collected by a module
     - **/log/moduleClosed** module closed by the user
@@ -30,7 +32,7 @@ Notes:
 
 ## Important attributes
 
-In the query and response format between a client and the Privacy Proxy, there are three attributes that are particularly important for the logging functionality. Developers are required to provide these attributes when they send queries or make calls to the logging endpoints:
+In the [query](https://github.com/EEXCESS/eexcess/wiki/%5B21.09.2015%5D-Request-and-Response-format#pp-query-format) and [response](https://github.com/EEXCESS/eexcess/wiki/%5B21.09.2015%5D-Request-and-Response-format#pp-response-format) format between a client and the Privacy Proxy, there are three attributes that are particularly important for the logging functionality. Developers are required to provide these attributes when they send queries or make calls to the logging endpoints:
 * **origin** An object, identifying the client, module and user. **Required for all queries and calls to logging endpoints.**
     - `clientType`: A String that identifies the client.  
 For example: "EEXCESS - Google Docs Plugin", "EEXCESS - Moodle Plugin", "EEXCESS - WordPress Plugin", etc. You are free to choose the name of your client.
@@ -48,7 +50,7 @@ To generate a globally unique ID for a user, compute a hash of (`clientType` + `
 }
 ```
 
-* **queryID** A string identifying the query. The `queryID` is generated on the Privacy Proxy and returned as an attribute in the response format. **Required for detailed-queries and calls to logging-endpoints.**
+* **queryID** A string identifying the query. The `queryID` is generated on the Privacy Proxy and returned as an attribute in the [response](https://github.com/EEXCESS/eexcess/wiki/%5B21.09.2015%5D-Request-and-Response-format#pp-response-format) format. **Required for detailed-queries and calls to logging-endpoints.**
 
 ```javascript
 "queryID": "A33B29B-BC67-426B-786D-322F85182DA6"
@@ -66,15 +68,14 @@ Client-developers *need to* provide a static `origin`-object for each module the
 Client-developers *need to* keep track of the `queryID` returned in the response to each query. It must be included in all detailed-queries and logging-calls.  
 Client-developers *can* include `loggingLevel` in the query format to suppress implicit logging of queries.
 
-
 ## Query Format
+
+See the full documentation of the [Privacy Proxy Query Format](https://github.com/EEXCESS/eexcess/wiki/%5B21.09.2015%5D-Request-and-Response-format#pp-query-format).
 
 ## Response Format
 
-# Logging-API
+See the full documentation of the [Privacy Proxy Response Format](https://github.com/EEXCESS/eexcess/wiki/%5B21.09.2015%5D-Request-and-Response-format#pp-response-format)
 
-## Information required on the client
+# Client-API
 
-## Client-side
-
-## Server-side
+As a client-developer you don't need to call the logging-endpoints yourself. EEXCESS provides a client-side logging-API which is part of the [c4-repository](https://github.com/EEXCESS/c4)
