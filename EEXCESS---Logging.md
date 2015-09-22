@@ -23,7 +23,7 @@ Two types of logging are performed on the Privacy Proxy.
 
 ## Important attributes
 
-In the [query](https://github.com/EEXCESS/eexcess/wiki/%5B21.09.2015%5D-Request-and-Response-format#pp-query-format) and [response](https://github.com/EEXCESS/eexcess/wiki/%5B21.09.2015%5D-Request-and-Response-format#pp-response-format) format between a client and the Privacy Proxy, there are three attributes that are particularly important for the logging functionality. Developers are required to provide these attributes when they send queries or make calls to the logging endpoints:
+In the [query](https://github.com/EEXCESS/eexcess/wiki/%5B21.09.2015%5D-Request-and-Response-format#pp-query-format) and [response](https://github.com/EEXCESS/eexcess/wiki/%5B21.09.2015%5D-Request-and-Response-format#pp-response-format) format between a client and the Privacy Proxy, there are three attributes that are particularly important for the logging functionality. Developers are asked to provide these attributes when they send queries or make calls to the logging endpoints:
 * **origin** An object, identifying the client, module and user. **Required for all queries and calls to logging endpoints.**
     - `clientType`: A String that identifies the client.  
 For example: "EEXCESS - Google Docs Plugin", "EEXCESS - Moodle Plugin", "EEXCESS - WordPress Plugin", etc. You are free to choose the name of your client.
@@ -104,7 +104,7 @@ Method: POST
 Input: `origin`, `content.name`
 * **/log/moduleClosed** module closed by the user  
 Method: POST  
-Input: `origin`, `content.name`
+Input: `origin`, `content.name`, `content.duration`
 * **/log/moduleStatisticsCollected** logs collected by a module. A module can collect usage statistics on its own responsibility and use this endpoint to log the data.  
 Method: POST  
 Input: `origin`, `content.<various>`
@@ -114,7 +114,7 @@ Method: POST
 Input: `origin`, `queryID`, `content.documentBadge`
 * **/log/itemClosed** item closed by the user  
 Method: POST  
-Input: `origin`, `queryID`, `content.documentBadge`
+Input: `origin`, `queryID`, `content.documentBadge`, `content.duration`
 * **/log/itemCitedAsImage** item cited in a document as an image  
 Method: POST  
 Input: `origin`, `queryID`, `content.documentBadge`
@@ -130,7 +130,7 @@ Input: `origin`, `queryID`, `content.documentBadge`, `content.rating`
 
 As a client-developer you should not call these endpoints directly but use the [client-logging API](#client-api) instead.
 
-## Formats
+## Input Formats
 
 `content.name`
 ```javascript
@@ -138,6 +138,18 @@ As a client-developer you should not call these endpoints directly but use the [
    ...,
    "content": {
        "name": "SearchResultList"
+   }
+}
+```
+
+`content.duration`
+```javascript
+{
+   ...,
+   "content": {
+       /* Duration indicates the number of milliseconds the user spent on watching */  
+       /* the detailed view of an item or how long she used a module */
+       "duration": 64095
    }
 }
 ```
@@ -168,24 +180,53 @@ As a client-developer you should not call these endpoints directly but use the [
 {
    ...,
    "content": {
-       "rating": {
-            "@context" : "http://www.w3.org/ns/oa-context-20130208.json",
-            "@type" : "oa:Annotation",
-            "hasTarget" : {
-                "@id" : "http://europeana.eu/resolve/record/2022350/542DF28412FF874428B9FAB96756B2AE88B3A680"
-            },
-            "hasBody" : {
-                "http://purl.org/stuff/rev#rating" : 2,
-                "http://purl.org/stuff/rev#minRating" : 1,
-                "http://purl.org/stuff/rev#maxRating" : 2
-            }
+       "documentBadge": {
+            "id":"sl23394330",
+            "uri":"http://service.wissens-server.com/wissensserver/view.html?a=t&r=CURRENT&i=sl23394330&s=BEP&v=eexcess&w=EEXCESS",
+            "provider":"Wissenmedia"
        },
-       ...
+       "rating": {
+            "minRating": 1,
+            "maxRating": 2,
+            "rating": 2
+       }
    },
-   ...
+   "queryID": "A33B29B-BC67-426B-786D-322F85182DA6"
 }
 ```
 
+## Output Formats
+
+The Privacy Proxy stores the log entries as json-objects. An entry in the log file has the format:
+```javascript
+{
+    “interactionType”: “...”,
+    “timestamp”: “1234567890”, 
+    “IP”: “132.231.111.197”,
+    “origin”: {
+        “userID”: “E993A29B-A063-426D-896E-131F85193EB7”, 
+        “clientType”: “EEXCESS - Google Chrome Extension”, 
+        “clientVersion”: “2beta”, 
+        “module”: “facetScape”
+    }, 
+    “content”: { … }, 
+    “queryID”: "A33B29B-BC67-426B-786D-322F85182DA6"
+}
+```
+`interactionType` is a String indicating the type of interaction that was logged. The content of the `content` attribute is identical to the `content` you provided in the [input format](#input-formats) mentioned above. The following list shows the different `interactionType`s and the content of the `content` attribute that is stored in the log-file:
+- "query": [Query Format](https://github.com/EEXCESS/eexcess/wiki/%5B21.09.2015%5D-Request-and-Response-format#pp-query-format)
+- "response": [Response Format](https://github.com/EEXCESS/eexcess/wiki/%5B21.09.2015%5D-Request-and-Response-format#pp-response-format)
+- "detailsQuery": [Details Query](https://github.com/EEXCESS/eexcess/wiki/%5B21.09.2015%5D-Request-and-Response-format#pp-details-query-format)
+- "detailsResponse": [Details Response](https://github.com/EEXCESS/eexcess/wiki/%5B21.09.2015%5D-Request-and-Response-format#pp-details-response-format)
+- "moduleOpened": `content.name`
+- "moduleClosed": `content.name`, `content.duration`
+- "moduleStatisticsCollected": `content.<various>`
+- "itemOpened": `content.documentBadge`
+- "itemClosed": `content.documentBadge`, `content.duration`
+- "itemCitedAsImage": `content.documentBadge`
+- "itemCitedAsText": `content.documentBadge`
+- "itemCitedAsHyperlink": `content.documentBadge`
+- "itemRated": `content.documentBadge`, `content.rating`
 
 # Client-API
 
