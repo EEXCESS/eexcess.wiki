@@ -1,5 +1,17 @@
 # Overview
 
+Content of this page
+* Overview
+    - [Important attributes](#important-attributes)
+* [Implicit Logging](#implicit-logging)
+    - [Query Format](#query-format)
+    - [Response Format](#response-format)
+* [Explicit Logging](#explicit-logging)
+    - [Endpoints](#endpoints)
+    - [Input Formats](#input-formats)
+    - [Output Formats](#output-formats)
+* [Client-API](#client-api)
+
 The format described in the following will replace the old logging format mentioned [here](https://github.com/EEXCESS/eexcess/wiki/logging-on-privacy-proxy). The following interactions can be logged on the Privacy Proxy (all including a timestamp, userID and origin):
 
 * query/details query sent by the client (+ whole user profile as shown below)
@@ -230,4 +242,4 @@ The Privacy Proxy stores the log entries as json-objects. An entry in the log fi
 
 # Client-API
 
-As a client-developer you don't need to call the logging-endpoints yourself. EEXCESS provides a client-side logging-API which is part of the [c4-repository](https://github.com/EEXCESS/c4)
+As a client-developer you don't need to call the logging-endpoints yourself. EEXCESS provides a client-side logging-API which is part of the [c4-repository](https://github.com/EEXCESS/c4) (available soon)
