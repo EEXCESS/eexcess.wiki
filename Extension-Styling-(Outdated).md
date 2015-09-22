@@ -1,3 +1,6 @@
+# This page is outdated.
+
+
 ## General Workflow for the uninitiated 
 To edit the extension's styling, follow these steps:
 * clone the hackathon repository (https://github.com/EEXCESS/hackathon.git)
