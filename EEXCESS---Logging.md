@@ -242,4 +242,13 @@ The Privacy Proxy stores the log entries as json-objects. An entry in the log fi
 
 # Client-API
 
-As a client-developer you don't need to call the logging-endpoints yourself. EEXCESS provides a client-side logging-API which is part of the [c4-repository](https://github.com/EEXCESS/c4) (available soon)
+As a client-developer you don't need to call the logging-endpoints yourself. EEXCESS provides a client-side logging-API which is part of the [c4-repository](https://github.com/EEXCESS/c4). (available soon)
+
+=== PRELIMINARY
+
+A preliminary version is available in the 'develop'-branch of 'visualization-widgets'-repository.
+
+visualization-widgets/examples/c4/logging.js provides methods to log the interactionTypes mentioned above. Please have a look at visualization-widgets/examples/loggingIndex.html to see a basic example of how logging can be integrated into a dummy client-application that embeds a dummy module 'LoggingTestModule'.
+
+The example is already adjusted to the new [query and response format](https://github.com/EEXCESS/eexcess/wiki/%5B21.09.2015%5D-Request-and-Response-format). Once the servers adopt the new format as well, you should not see ServerErrors anymore.
+
