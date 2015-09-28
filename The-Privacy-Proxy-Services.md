@@ -11,8 +11,8 @@
 - **Get details.** This service forwards the query to the Federated Recommender and return the detailed results.
  - URL: `{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1/getDetails`, 
  - Method: POST, 
- - Input: JSON (see [documentation](Request-and-Response-format-for-call-to-federated-recommender-and-privacy-proxy#details-request-format)), 
- - Output: JSON (see [documentation](Request-and-Response-format-for-call-to-federated-recommender-and-privacy-proxy#details-response-format)). 
+ - Input: JSON (see [documentation](%5Bcurrent%5D--Request-and-Response-format-for-call-to-federated-recommender-and-privacy-proxy#details-request-format)), 
+ - Output: JSON (see [documentation](%5Bcurrent%5D--Request-and-Response-format-for-call-to-federated-recommender-and-privacy-proxy#details-response-format)). 
 
 ## PEAS
 
@@ -34,7 +34,7 @@
  - URL: `{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1/getRegisteredPartners`, 
  - Method: GET, 
  - Input: None, 
- - Output: JSON (see [documentation](Request-and-Response-format-for-call-to-federated-recommender-and-privacy-proxy#get-the-registered-partners-and-their-statistics)).
+ - Output: JSON (see [documentation](%5Bcurrent%5D--Request-and-Response-format-for-call-to-federated-recommender-and-privacy-proxy#get-the-registered-partners-and-their-statistics)).
 
 - **Get partner favicon.** This service returns the favicon of a given partner. 
  - URL: `{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1/getPartnerFavIcon`, 
