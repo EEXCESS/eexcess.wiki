@@ -5,7 +5,7 @@
 - **Get recommendations.** This service forwards the query to the Federated Recommender and return the recommendations.  
  - URL: `{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1/recommend`,
  - Method: POST, 
- - Input: JSON (see [documentation](Request-and-Response-format-for-call-to-federated-recommender-and-privacy-proxy#request-formats)), 
+ - Input: JSON (see [documentation](%5Bcurrent%5D--Request-and-Response-format-for-call-to-federated-recommender-and-privacy-proxy#request-formats)), 
  - Output: JSON (see [documentation](Request-and-Response-format-for-call-to-federated-recommender-and-privacy-proxy#response-formats)). 
 
 - **Get details.** This service forwards the query to the Federated Recommender and return the detailed results.
