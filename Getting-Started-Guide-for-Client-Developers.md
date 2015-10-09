@@ -61,9 +61,49 @@ https://eexcess-dev.joanneum.at/eexcess-privacy-proxy-issuer-1.0-SNAPSHOT/issuer
 At first the output might look large and messy, have a look a the prettily-printed output of the [first response](https://github.com/EEXCESS/eexcess/files/10626/first-response.json.txt).
 
 ### Step 3: Understanding the response from the server
-
+For the purpose of this guide, we will not have a look at the full details of the response, just at the parts that are relevant to display a simple result list. 
+To do this, we only need to look at the parts of the  [sample response](https://github.com/EEXCESS/eexcess/files/10626/first-response.json.txt) that starts with "result". Have a look at a simplified version with two results:
 ```javascript
+   "result": [
+       {
+            "date": "1831-01-01",
+            "documentBadge": {
+                "id": "/2022333/7B368875DFBE1387BE26CBE7F8DDD8B69CB3204F",
+                "provider": "Europeana",
+                "uri": "http://europeana.eu/resolve/record/2022333/7B368875DFBE1387BE26CBE7F8DDD8B69CB3204F"
+            },
+            "generatingQuery": "(Douglas AND Adams)",
+            "language": "en",
+            "licence": "http://www.europeana.eu/rights/rr-r/",
+            "mediaType": "TEXT",
+            "resultGroup": [],
+            "title": "prospects of Britain [electronic resource]"
+        },
+        {
+            "date": "unknown",
+            "documentBadge": {
+                "id": "U7NMVM4IJDE77EVQN4WTBVRCCVS5THIW",
+                "provider": "Deutsche Digitale Bibliothek",
+                "uri": "https://www.deutsche-digitale-bibliothek.de/item/U7NMVM4IJDE77EVQN4WTBVRCCVS5THIW"
+            },
+            "generatingQuery": "Douglas AND Adams",
+            "language": "unknown",
+            "licence": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "mediaType": "unknown",
+            "resultGroup": [],
+            "title": "Per Anhalter durch die Galaxis - im Licht der Wissenschaft"
+        }
+]
 ```
+
+The first result was provided by Europeana. Attributes that are of interest for a first implementation of a result list are 
+
+* The **title** of the digital object ("title": "prospects of Britain [electronic resource]")
+* The **URI**, where the resource can be found ("uri": "http://europeana.eu/resolve/record/2022333)
+* The **date**, that is assigned to this object. This could either be the data of generation, the date of excavation (of an architectural object) the date, the object was published digitally (in the case of publications for instance). In general the meaning of the date field is not unambiguous, an filling the data correctly on the server-side is ongoing research in the field of meta-data harmonization.
+* The **media type**. Media types can either be "text", "images", "audio", "video", "3d" (for an example look at [this object](http://www.europeana.eu/portal/record/2020703/DR_UAEMAT_13a.html) , which holds a PDF with integrated 3D content ), or "unkown" (if we don't know exactly).
+ 
+
 ## Further Resources
 
 * The request format in detail https://github.com/EEXCESS/eexcess/wiki/%5B21.09.2015%5D-Request-and-Response-format/
