@@ -15,9 +15,11 @@ This is the EEXCESS Documentation Wiki for cross-component documentation. Detail
 - [Extension styling](Extension-Styling) describes how the Chrome Extension can be styled in order to get a partner branding.  
 - [PEAS protocol (indistinguishability)](https://github.com/EEXCESS/peas#indistinguishability-protocol) describes how to use the PEAS javascript component to obfuscate queries and filter the results. 
 
-## General Topics
-- [Query Construction and Query Language](Query-Construction-and-Query-Language)
-
 ## Handbooks and HowTo's
 - [Integration of a New Data Provider](https://github.com/EEXCESS/eexcess/wiki/Integration-of-a-New-Data-Provider)
 - [Implementation of a New Partner Recommender](https://github.com/EEXCESS/eexcess/wiki/Implementation-of-a-New-Partner-Recommender)
+- [Getting Started Guide for Client Developers] (https://github.com/EEXCESS/eexcess/wiki/Getting-Started-Guide-for-Client-Developers)
+
+## General Topics
+- [Query Construction and Query Language](Query-Construction-and-Query-Language)
+
