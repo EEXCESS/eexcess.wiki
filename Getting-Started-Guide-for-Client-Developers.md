@@ -6,7 +6,7 @@ You will learn about the three important ingredients
 
 * The request format, i.e., how to ask for results from the server.
 * The response format, i.e., how the responses from the server look like.
-* The server endpoint, i.e. to whom to talk to when wanting responses.
+* The server endpoint, i.e. whom to talk to when wanting responses.
  
 We will do this in a step by step fashion. 
 ## Step-by-Step Tutorial
