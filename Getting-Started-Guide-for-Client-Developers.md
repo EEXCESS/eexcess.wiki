@@ -30,6 +30,7 @@ The json object for the minimal request looks like the following:
 }
 ```
 You might want to copy and past this json code and save it as "simple-request.json".
+Alternatively, you might download [simple example json](https://github.com/EEXCESS/eexcess/files/10625/simple-request.json.txt) and remove the .txt file ending.
 
 ### Step 2: Sending the request to the server
 An installation of the EEXCESS server components is located at the server 
@@ -50,7 +51,17 @@ curl -X POST -d @simple-request.json \
 https://eexcess-dev.joanneum.at/eexcess-privacy-proxy-issuer-1.0-SNAPSHOT/issuer/recommend
 ```
 
-### Step 3: Getting the response from the server
+If you have python installed you can get a prettier output when using
+```
+curl -X POST -d @simple-request.json \
+--header "Accept: application/json" --header "Content-Type:application/json" \
+https://eexcess-dev.joanneum.at/eexcess-privacy-proxy-issuer-1.0-SNAPSHOT/issuer/recommend \
+| python -mjson.tool
+```
+At first the output might look large and messy, have a look a the prettily-printed output of the [first response](https://github.com/EEXCESS/eexcess/files/10626/first-response.json.txt).
+
+### Step 3: Understanding the response from the server
+
 ```javascript
 ```
 ## Further Resources
