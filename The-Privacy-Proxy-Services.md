@@ -1,15 +1,17 @@
 # Services
 
+This page considers two variables: `server-url` and `path`. Examples of values are respectively `https://eexcess-dev.joanneum.at` and `eexcess-privacy-proxy-issuer-1.0-SNAPSHOT/issuer`. 
+
 ## Recommendation
 
 - **Get recommendations.** This service forwards the query to the Federated Recommender and return the recommendations.  
- - URL: `{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1/recommend`,
+ - URL: `{server-url}/{path}/recommend`,
  - Method: POST, 
  - Input: JSON (see [documentation](%5Bcurrent%5D--Request-and-Response-format-for-call-to-federated-recommender-and-privacy-proxy#request-formats)), 
  - Output: JSON (see [documentation](%5Bcurrent%5D--Request-and-Response-format-for-call-to-federated-recommender-and-privacy-proxy#response-formats)). 
 
 - **Get details.** This service forwards the query to the Federated Recommender and return the detailed results.
- - URL: `{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1/getDetails`, 
+ - URL: `{server-url}/{path}/getDetails`, 
  - Method: POST, 
  - Input: JSON (see [documentation](%5Bcurrent%5D--Request-and-Response-format-for-call-to-federated-recommender-and-privacy-proxy#details-request-format)), 
  - Output: JSON (see [documentation](%5Bcurrent%5D--Request-and-Response-format-for-call-to-federated-recommender-and-privacy-proxy#details-response-format)). 
@@ -17,7 +19,7 @@
 ## PEAS
 
 - **Get co-occurrence graph.** This service returns the co-occurrence graph of query terms. It must be used wisely, as the result is potentially voluminous (caching the result is recommended). 
- - URL: `{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1/getCoOccurrenceGraph`,
+ - URL: `{server-url}/{path}/getCoOccurrenceGraph`,
  - Method: GET, 
  - Input: None, 
  - Output: JSON (see [documentation](https://github.com/EEXCESS/peas#co-occurrence-graph)).
@@ -31,13 +33,13 @@
 ## Information about partners
 
 - **Get registered partners.** This service forwards the request to the Federated Recommender and returns the list of partners currently registered with some statistics. 
- - URL: `{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1/getRegisteredPartners`, 
+ - URL: `{server-url}/{path}/getRegisteredPartners`, 
  - Method: GET, 
  - Input: None, 
  - Output: JSON (see [documentation](%5Bcurrent%5D--Request-and-Response-format-for-call-to-federated-recommender-and-privacy-proxy#get-the-registered-partners-and-their-statistics)).
 
 - **Get partner favicon.** This service returns the favicon of a given partner. 
- - URL: `{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1/getPartnerFavIcon`, 
+ - URL: `{server-url}/{path}/getPartnerFavIcon`, 
  - Method: GET, 
  - Input: None, 
  - Parameters: `partnerId` (the partners id can be retrieved using the `getRegisteredPartners` service),
@@ -46,7 +48,7 @@
 ## Miscellaneous
 
 - **Suggests DBpedia categories.** This service is used to suggest DBpedia categories when the user specifies interests on the profile page. It forwards the query to another REST API (hosted by Passau) that does the job and return suggestions of DBpedia-categories. 
- - URL: `{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1/disambiguate`,
+ - URL: `{server-url}/{path}/disambiguate`,
  - Method: POST,
  - Input: JSON (format: `{"input":"war", "language":"en"}`),
  - Output: JSON.
@@ -61,7 +63,7 @@
 ## Logging
 
 - **Log interaction.** This service is used to log users' interactions on the Privacy Proxy. 
- - URL: `{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1/log/{InteractionType}` (*), 
+ - URL: `{server-url}/{path}/log/{InteractionType}` (*), 
  - Method: POST, 
  - Input: JSON (see [documentation](EEXCESS---Logging)), 
  - Output: None. 
