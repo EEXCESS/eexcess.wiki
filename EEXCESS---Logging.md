@@ -2,7 +2,7 @@
 
 Content of this page
 * Overview
-    - [Important attributes](#important-attributes)
+    - [Main attributes](#main-attributes)
 * [Implicit Logging](#implicit-logging)
     - [Query Format](#query-format)
     - [Response Format](#response-format)
@@ -33,7 +33,7 @@ Two types of logging are performed on the Privacy Proxy.
 2. Any other information is logged by _explicitly_ calling methods of the logging-API provided by the Privacy Proxy.  
     - [Explicit Logging](#explicit-logging)
 
-## Important attributes
+## Main attributes
 
 In the [query](https://github.com/EEXCESS/eexcess/wiki/%5B21.09.2015%5D-Request-and-Response-format#pp-query-format) and [response](https://github.com/EEXCESS/eexcess/wiki/%5B21.09.2015%5D-Request-and-Response-format#pp-response-format) format between a client and the Privacy Proxy, there are three attributes that are particularly important for the logging functionality. Developers are asked to provide these attributes when they send queries or make calls to the logging endpoints:
 * **origin** An object, identifying the client, module and user. **Required for all queries and calls to logging endpoints.**
