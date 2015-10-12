@@ -25,7 +25,7 @@ This page considers two variables: `server-url` and `path`. Examples of values a
  - Output: JSON (see [documentation](https://github.com/EEXCESS/peas#co-occurrence-graph)).
 
 - **Get maximal cliques.** This service returns the set of maximal cliques extracted from the co-occurrence graph. Similarly to the previous service, it should be used wisely. 
- - URL: `{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1/getMaximalCliques`,
+ - URL: `{server-url}/{path}/getMaximalCliques`,
  - Method: GET, 
  - Input: None, 
  - Output: JSON (see [documentation](https://github.com/EEXCESS/peas#cliques)).
@@ -54,7 +54,7 @@ This page considers two variables: `server-url` and `path`. Examples of values a
  - Output: JSON.
 
 - **Get preview image.** This service returns a default image if the media is not available. 
- - URL: `{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1/getPreviewImage`, 
+ - URL: `{server-url}/{path}/getPreviewImage`, 
  - Method: GET, 
  - Input: None, 
  - Parameters: `type` (can be `text`, `audio`, `3d`, `image`, `video`, `other` or `unknown`),
