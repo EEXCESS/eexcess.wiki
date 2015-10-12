@@ -60,7 +60,7 @@
 
 ## Logging
 
-This service is used to log on the Privacy Proxy the interaction with the user. It is accessible through `{server-url}/eexcess-privacy-proxy/api/v1/log/{InteractionType}`. All the details are given [here](logging-on-privacy-proxy). 
+This service is used to log on the Privacy Proxy the interaction with the user. It is accessible through `{server-url}/eexcess-privacy-proxy/api/v1/log/{InteractionType}`. All the details are given [here](EEXCESS---Logging). 
 
 # Implementation
 
