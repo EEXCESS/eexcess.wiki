@@ -61,11 +61,14 @@
 ## Logging
 
 - **Log interaction.** This service is used to log users' interactions on the Privacy Proxy. 
- - URL: `{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1/log/{InteractionType}`, `InteractionType` is one of these values: `moduleOpened`, `moduleClosed`, `moduleStatisticsCollected`, `itemOpened`, `itemClosed`, `itemCitedAsImage`, `itemCitedAsText`, `itemCitedAsHyperlink`, `itemRated`. 
+ - URL: `{server-url}/eexcess-privacy-proxy-1.0-SNAPSHOT/api/v1/log/{InteractionType}` (*), 
  - Method: POST, 
  - Input: JSON (see [documentation](EEXCESS---Logging)), 
  - Output: None. 
+
 All the details are given [here](EEXCESS---Logging). 
+
+(*) `InteractionType` is one of these values: `moduleOpened`, `moduleClosed`, `moduleStatisticsCollected`, `itemOpened`, `itemClosed`, `itemCitedAsImage`, `itemCitedAsText`, `itemCitedAsHyperlink`, `itemRated`. 
 
 # Implementation
 
