@@ -47,13 +47,17 @@ This page considers two variables: `server-url` and `path`. Examples of values a
 
 ## Miscellaneous
 
-- **Suggests categories.** This service is used to suggest DBpedia categories given an interest. 
+- **Suggests categories.** This service is used to suggest DBpedia categories given an input. 
  - URL: `{server-url}/{path}/suggestCategories`,
  - Method: POST,
  - Input: JSON (format: `{"input":"war", "language":"en"}`),
  - Output: JSON (see [documentation](https://github.com/quhfus/DoSeR/wiki/Category-Suggestion)).
 
-recognizeEntity
+- **Recognize Entity.** This service is used to ... 
+ - URL: `{server-url}/{path}/recognizeEntity `,
+ - Method: POST,
+ - Input: JSON (format: `{"paragraphs":[{"id":"0", "headline":"test headline", "content":"..."}]}`),
+ - Output: JSON (see documentation).
 
 - **Get preview image.** This service returns a default image if the media is not available. 
  - URL: `{server-url}/{path}/getPreviewImage`, 
