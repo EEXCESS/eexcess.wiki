@@ -1,7 +1,4 @@
-# Overview
-
-Content of this page
-* Overview
+* [Overview](#overview)
     - [Main attributes](#main-attributes)
 * [Implicit Logging](#implicit-logging)
     - [Query Format](#query-format)
@@ -11,6 +8,8 @@ Content of this page
     - [Input Formats](#input-formats)
     - [Output Formats](#output-formats)
 * [Client-API](#client-api)
+
+# Overview
 
 The format described in the following will replace the old logging format mentioned [here](https://github.com/EEXCESS/eexcess/wiki/logging-on-privacy-proxy). The following interactions can be logged on the Privacy Proxy (all including a timestamp, userID and origin):
 
@@ -251,4 +250,3 @@ A preliminary version is available in the 'develop'-branch of 'visualization-wid
 visualization-widgets/examples/c4/logging.js provides methods to log the interactionTypes mentioned above. Please have a look at visualization-widgets/examples/loggingIndex.html to see a basic example of how logging can be integrated into a dummy client-application that embeds a dummy module 'LoggingTestModule'.
 
 The example is already adjusted to the new [query and response format](https://github.com/EEXCESS/eexcess/wiki/%5B21.09.2015%5D-Request-and-Response-format). Once the servers adopt the new format as well, you should not see ServerErrors anymore.
-
