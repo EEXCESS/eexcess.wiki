@@ -1,3 +1,13 @@
+* [Services](#services)
+ * [Recommendation](#recommendation)
+ * [PEAS](#peas)
+ * [Information about partners](#information-about-partners)
+ * [Miscellaneous](#miscellaneous)
+ * [Logging](#logging)
+* [Implementation](#implementation)
+ * [Query log](#query-log)
+ * [Co-occurrence graph and Maximal cliques](#co-occurrence-graph-and-maximal-cliques)
+
 # Services
 
 This page considers two variables: `server-url` and `path`. Examples of values are respectively `https://eexcess-dev.joanneum.at` and `eexcess-privacy-proxy-issuer-1.0-SNAPSHOT/issuer`. 
