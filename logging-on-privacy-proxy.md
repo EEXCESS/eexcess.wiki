@@ -1,6 +1,6 @@
 --- 
 
-**This page is obsolete. The up-to-date documentation can be found [here](https://github.com/EEXCESS/eexcess/wiki/EEXCESS---Logging).**
+**This page is obsolete (and will be deleted soon). The up-to-date documentation can be found [here](https://github.com/EEXCESS/eexcess/wiki/EEXCESS---Logging).**
 
 ---
 
