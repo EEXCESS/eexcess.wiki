@@ -11,8 +11,6 @@ This is the EEXCESS Documentation Wiki for cross-component documentation. Detail
 
 
 ## Client Documentation
-- [Adoption of the Chrome Extension to the SITOS Plugin](https://github.com/EEXCESS/eexcess/wiki/Case-Study:-Server-side-Implementation-into-Sitos-(easywiki)) in the first year prototype. The documentation should show the process on how to re-use EEXCESS client technology in special purpose settings. 
-- [Extension styling](Extension-Styling) describes how the Chrome Extension can be styled in order to get a partner branding.  
 - [PEAS protocol (indistinguishability)](https://github.com/EEXCESS/peas#indistinguishability-protocol) describes how to use the PEAS javascript component to obfuscate queries and filter the results. 
 
 ## Handbooks and HowTo's
@@ -22,4 +20,10 @@ This is the EEXCESS Documentation Wiki for cross-component documentation. Detail
 
 ## General Topics
 - [Query Construction and Query Language](Query-Construction-and-Query-Language)
+
+## Archive (HowTos for Older Versions and the like)
+- [Adoption of the Chrome Extension to the SITOS Plugin](https://github.com/EEXCESS/eexcess/wiki/Case-Study:-Server-side-Implementation-into-Sitos-(easywiki)) in the first year prototype. The documentation should show the process on how to re-use EEXCESS client technology in special purpose settings. 
+- [Extension styling](https://github.com/EEXCESS/eexcess/wiki/Extension-Styling-%28Outdated%29) describes 
+how the Chrome Extension can be styled in order to get a partner branding.  
+
 
