@@ -18,13 +18,13 @@ This page considers two variables: `server-url` and `path`. Examples of values a
  - URL: `{server-url}/{path}/recommend`,
  - Method: POST, 
  - Input: JSON (see [documentation](http://purl.org/eexcess/documentation/request-and-response-format#request-formats)), 
- - Output: JSON (see [documentation](%5Bcurrent%5D--Request-and-Response-format-for-call-to-federated-recommender-and-privacy-proxy#response-formats)). 
+ - Output: JSON (see [documentation](http://purl.org/eexcess/documentation/request-and-response-format#response-formats)). 
 
 - **Get details.** This service forwards the query to the Federated Recommender and return the detailed results.
  - URL: `{server-url}/{path}/getDetails`, 
  - Method: POST, 
- - Input: JSON (see [documentation](%5Bcurrent%5D--Request-and-Response-format-for-call-to-federated-recommender-and-privacy-proxy#details-request-format)), 
- - Output: JSON (see [documentation](%5Bcurrent%5D--Request-and-Response-format-for-call-to-federated-recommender-and-privacy-proxy#details-response-format)). 
+ - Input: JSON (see [documentation](http://purl.org/eexcess/documentation/request-and-response-format#details-request-format)), 
+ - Output: JSON (see [documentation](http://purl.org/eexcess/documentation/request-and-response-format#details-response-format)). 
 
 ## PEAS
 
@@ -46,7 +46,7 @@ This page considers two variables: `server-url` and `path`. Examples of values a
  - URL: `{server-url}/{path}/getRegisteredPartners`, 
  - Method: GET, 
  - Input: None, 
- - Output: JSON (see [documentation](%5Bcurrent%5D--Request-and-Response-format-for-call-to-federated-recommender-and-privacy-proxy#get-the-registered-partners-and-their-statistics)).
+ - Output: JSON (see [documentation](http://purl.org/eexcess/documentation/request-and-response-format#get-the-registered-partners-and-their-statistics)).
 
 - **Get partner favicon.** This service returns the favicon of a given partner. 
  - URL: `{server-url}/{path}/getPartnerFavIcon`, 
