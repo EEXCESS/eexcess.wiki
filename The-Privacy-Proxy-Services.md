@@ -57,10 +57,10 @@ This page considers two variables: `server-url` and `path`. Examples of values a
 
 ## Miscellaneous
 
-- **Suggests categories.** This service is used to suggest DBpedia categories given an input. It is provided by the [DoSeR] framework](https://github.com/quhfus/DoSeR/wiki/Category-Suggestion). 
+- **Suggests categories.** This service is used to suggest DBpedia categories given an input. It is provided by the [DoSeR](https://github.com/quhfus/DoSeR/wiki/Category-Suggestion) framework. 
  - URL: `{server-url}/{path}/suggestCategories`,
  - Method: POST,
- - Input: JSON (format: `{"input":"war", "language":"en"}`),
+ - Input: JSON (see [documentation](https://github.com/quhfus/DoSeR/wiki/Category-Suggestion)),
  - Output: JSON (see [documentation](https://github.com/quhfus/DoSeR/wiki/Category-Suggestion)).
 
 - **Recognize Entity.** This service is used to ... 
