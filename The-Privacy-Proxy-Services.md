@@ -73,24 +73,31 @@ This page considers two variables: `server-url` and `path`. Examples of values a
     "paragraphs": [{
         "id": "0",
         "topic": {
-            "text": "Ada Lovelace",
-            "entityUri": "http://dbpedia.org/resource/Ada_Lovelace",
+            "text": "...",
+            "entityUri": "...",
             "categories": [],
             "type": "",
             "offset": []
         },
         "time": [{
-            "mention": "10 December 1815",
+            "mention": "...",
             "relevantEntities": [{
-                "text": "Ada Lovelace",
-                "entityUri": "http://dbpedia.org/resource/Ada_Lovelace",
-                "categories": [{
-                    "name": "Ada programming language",
-                    "uri": "http://dbpedia.org/resource/Category:Ada_programming_language"
-                }, {
-                    "name": "British computer scientists",
-                    "uri": "http://dbpedia.org/resource/Category:British_computer_scientists"
-                }, {
+                "text": "...",
+                "entityUri": "...",
+                "categories": [{"name": "...", "uri": "..."}, {...}]
+        }], 
+        "statistic": [{
+            "key": {
+                "text": "...",
+                "entityUri": "...",
+                "categories": [...],
+                "type": "Misc",
+                "offset": [244]
+            },
+            "value": 5
+        }
+    }]
+}
 ```
 ).
 
