@@ -67,7 +67,32 @@ This page considers two variables: `server-url` and `path`. Examples of values a
  - URL: `{server-url}/{path}/recognizeEntity `,
  - Method: POST,
  - Input: JSON (format: `{"paragraphs":[{"id":"0", "headline":"test headline", "content":"..."}]}`),
- - Output: JSON (see documentation).
+ - Output: JSON (format: 
+```javascript
+{
+    "paragraphs": [{
+        "id": "0",
+        "topic": {
+            "text": "Ada Lovelace",
+            "entityUri": "http://dbpedia.org/resource/Ada_Lovelace",
+            "categories": [],
+            "type": "",
+            "offset": []
+        },
+        "time": [{
+            "mention": "10 December 1815",
+            "relevantEntities": [{
+                "text": "Ada Lovelace",
+                "entityUri": "http://dbpedia.org/resource/Ada_Lovelace",
+                "categories": [{
+                    "name": "Ada programming language",
+                    "uri": "http://dbpedia.org/resource/Category:Ada_programming_language"
+                }, {
+                    "name": "British computer scientists",
+                    "uri": "http://dbpedia.org/resource/Category:British_computer_scientists"
+                }, {
+```
+).
 
 - **Get preview image.** This service returns a default image if the media is not available. 
  - URL: `{server-url}/{path}/getPreviewImage`, 
