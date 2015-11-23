@@ -43,7 +43,7 @@ application/json
    "birthDate":1433924619545,
    /*Amount of items the result should return. Default is 10*/
    /*Datatype: Integer*/
-   "numResults":10,
+   "numResult":10,
    /*Gender of the User. May be left empty.*/
    /*Datatype: String*/
    "gender":"female",
