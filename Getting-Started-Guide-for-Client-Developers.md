@@ -106,6 +106,6 @@ The first result was provided by Europeana. Attributes that are of interest for 
 
 ## Further Resources
 
-* The request format in detail https://github.com/EEXCESS/eexcess/wiki/%5B21.09.2015%5D-Request-and-Response-format/
-* The response format in detail https://github.com/EEXCESS/eexcess/wiki/%5B21.09.2015%5D-Request-and-Response-format/)
+* The request format in detail https://github.com/EEXCESS/eexcess/wiki/Request-and-Response-format
+* The response format in detail https://github.com/EEXCESS/eexcess/wiki/Request-and-Response-format
 * The server endpoints in detail https://github.com/EEXCESS/eexcess/wiki/The-Privacy-Proxy-Services 
