@@ -198,7 +198,16 @@ application/json
          "source":"source2",
          "uri":"http://google.de"
       }
-   ]
+   ],
+   /*Preferences of the user. Here a frontend or the user itself can state preferences about the returned content of the system. Depending on the ranking algorithm the corresponding content might be boosted within the result list or filtered. */
+   /*Datatype: FeatureVector*/
+   "preferences":{
+         "text": 0.0,
+         "video": 0.0,
+         "picture": 43.0,
+         "openLicence": 0.0,
+         "expertLevel": 0.0}
+
 }
 ```
 ## Response Format
